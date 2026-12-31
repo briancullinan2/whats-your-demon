@@ -1,0 +1,41 @@
+{
+  "id": "lilith",
+  "plateNumber": "Plate V",
+  "folioRef": "Cat. 005 · Isaiah & Alphabet of Ben Sira",
+  "name": "Lilith",
+  "epithet": "Sovereign of Clean Exits & Unbothered Standards",
+  "tradition": "Apocryphal",
+  "sourceText": "Isaiah 34:14 & Alphabet of Ben Sira, c. 8th–10th c.",
+  "summary": "You are the patron figure of leaving the conversation the exact moment the terms become insulting—gracefully, permanently, and accompanied by an extremely judgemental snowy owl.",
+  "psychologyEssay": "In medieval Jewish apocrypha, Lilith simply refused to pretend she was unequal to Adam, packed her wings, and moved to the Red Sea rather than negotiate her dignity. That calm, arctic self-respect defines your entire psychological aura. You do not beg, explain twice, or hover where you are undervalued. When others scramble to manage your reaction, you are already reading under the pomegranate trees.",
+  "canonQuirk": "She is the only biblical-adjacent demon whose entire origin story boils down to saying \"actually, we can both be in charge or I am literally flying away.\"",
+  "modernHabitat": "Quiet midnight balconies, leaving texts on read without guilt, and solo museum trips.",
+  "tellTaleSign": "Offers a single polite warning smile before emotionally deleting someone in real time.",
+  "darkTriadRead": {
+    "charmStrategy": "Serene unavailability that makes insecure egos immediately try too hard.",
+    "pettySuperpower": "Saying \"that works for me\" in a tone that ends the meeting instantly.",
+    "selfSabotage": "Walking out before anyone gets a chance to redeem themselves because peace felt cooler."
+  },
+  "bestAllyId": "stolas",
+  "archRivalId": "paimon",
+  "shareLine": "I got Lilith — Sovereign of Clean Exits & Unbothered Standards. My snowy owl and I have decided to pass.",
+  "quote": "I never burn a bridge out of anger. I simply stop paying the toll.",
+  "image": "./assets/images/lilith.jpg",
+  "illustrationSlot": "assets/images/lilith.jpg",
+  "palette": {
+    "bg": "#1c294a",
+    "bgSecondary": "#0f162a",
+    "accent": "#a8443c",
+    "gold": "#d5b978",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 76,
+    "machiavellianism": 60,
+    "spite": 66,
+    "indolence": 52,
+    "pedantry": 54,
+    "appetite": 50
+  },
+  "rewardPage": "./rewards/lilith.html"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "stolas",
+  "plateNumber": "Plate XV",
+  "folioRef": "Cat. 015 · Ars Goetia No. 36",
+  "name": "Stolas",
+  "epithet": "Soft-Spoken Prince of Niche Hyperfixations",
+  "tradition": "Grimoire",
+  "sourceText": "Ars Goetia & Collin de Plancy’s Dictionnaire Infernal",
+  "summary": "A tall, polite crowned owl who literally just wants to walk quietly through the garden and tell you twelve astonishing facts about toxic moss and binary stars.",
+  "psychologyEssay": "Of all classic demons, Stolas carries the least malice and the most endearing scholarly obsession. He teaches astronomy, poisonous plants, and rare gemstones while sporting remarkably long owl legs and a tiny golden crown. Your \"dark triad\" trait is cheerful detachment from mundane small talk: you will nod politely through office gossip, then corner someone for forty minutes about medieval pigments.",
+  "canonQuirk": "De Plancy’s famous illustration portrays Stolas simply striding down a path like a regal owl wearing a crown—no pitchfork, no fire, just immaculate librarian posture.",
+  "modernHabitat": "Botanical conservatories, museum mineral halls, and sending voice notes titled \"quick rabbit hole.\"",
+  "tellTaleSign": "Accidentally says \"fun fact!\" about a plant that is wildly poisonous before remembering the dinner context.",
+  "darkTriadRead": {
+    "charmStrategy": "Earnest, oddly soothing curiosity that disarms cynics on contact.",
+    "pettySuperpower": "Politely steering any boring debate straight into obscure natural history.",
+    "selfSabotage": "Buying three reference books on a niche topic before confirming you have weekend time to read one."
+  },
+  "bestAllyId": "buer",
+  "archRivalId": "beelzebub",
+  "shareLine": "I got Stolas — Soft-Spoken Prince of Niche Hyperfixations. Let’s skip small talk and examine these dubious mushrooms.",
+  "quote": "Do you want the dramatic rumor, or would you prefer to know which fern causes mild hallucinations?",
+  "image": null,
+  "illustrationSlot": "assets/images/stolas.jpg",
+  "palette": {
+    "bg": "#243a4d",
+    "bgSecondary": "#14202c",
+    "accent": "#4a7c5f",
+    "gold": "#dfbe72",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 30,
+    "machiavellianism": 30,
+    "spite": 22,
+    "indolence": 66,
+    "pedantry": 90,
+    "appetite": 36
+  },
+  "rewardPage": "./rewards/stolas.html"
+}

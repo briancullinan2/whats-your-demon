@@ -1,0 +1,41 @@
+{
+  "id": "paimon",
+  "plateNumber": "Plate VIII",
+  "folioRef": "Cat. 008 · Ars Goetia No. 9",
+  "name": "Paimon",
+  "epithet": "King of Loud Entrances & Elite Networking",
+  "tradition": "Grimoire",
+  "sourceText": "Ars Goetia & Collin de Plancy’s Dictionnaire Infernal, 1818",
+  "summary": "Arrives on a dromedary accompanied by a full brass band and immediately introduces himself to the highest-ranking person in the room. Subtlety is for interns.",
+  "psychologyEssay": "Paimon is canonically polite, fiercely knowledgeable, and impossible to ignore—preceded everywhere by hosts of musicians playing trumpets and cymbals. You thrive where reputation, spectacle, and social leverage overlap. You remember every important name, curate legendary introductions, and quietly judge gatherings that fail to meet your production standards.",
+  "canonQuirk": "Grimoires warn that if you summon Paimon, you must immediately ask him to explain things calmly—otherwise his brass entourage just keeps playing over your conversation.",
+  "modernHabitat": "Rooftop launches, gallery openings, and leaving voice memos that sound like keynote addresses.",
+  "tellTaleSign": "Cannot casually \"drop by\" anywhere without a story, a bottle, and an entrance line.",
+  "darkTriadRead": {
+    "charmStrategy": "Treating every acquaintance like a future co-star in a prestige documentary.",
+    "pettySuperpower": "Stealing an entire room’s focus simply by greeting the host louder than expected.",
+    "selfSabotage": "Hiring a metaphorical marching band to deliver an update that could have been a quiet note."
+  },
+  "bestAllyId": "asmodeus",
+  "archRivalId": "lilith",
+  "shareLine": "I got Paimon — King of Loud Entrances & Elite Networking. Cue the trumpets and introduce me to your boss.",
+  "quote": "If a room did not notice you arrive, did you truly attend?",
+  "image": null,
+  "illustrationSlot": "assets/images/paimon.jpg",
+  "palette": {
+    "bg": "#6a4018",
+    "bgSecondary": "#3b220b",
+    "accent": "#942b20",
+    "gold": "#e8c468",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 98,
+    "machiavellianism": 82,
+    "spite": 40,
+    "indolence": 22,
+    "pedantry": 46,
+    "appetite": 78
+  },
+  "rewardPage": "./rewards/paimon.html"
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "titivillus",
+    "name": "Titivillus",
+    "epithet": "Patron of Dropped Syllables & Smug Corrections",
+    "tradition": "Medieval Lore",
+    "plateNumber": "Plate I",
+    "image": "./assets/images/titivillus.jpg",
+    "rewardJson": "./rewards/titivillus.json",
+    "rewardPage": "./rewards/titivillus.html"
+  },
+  {
+    "id": "asmodeus",
+    "name": "Asmodeus",
+    "epithet": "King of Romantic Chaos & Good Lighting",
+    "tradition": "Biblical",
+    "plateNumber": "Plate II",
+    "image": "./assets/images/asmodeus.jpg",
+    "rewardJson": "./rewards/asmodeus.json",
+    "rewardPage": "./rewards/asmodeus.html"
+  },
+  {
+    "id": "belphegor",
+    "name": "Belphegor",
+    "epithet": "Architect of Ingenious Shortcuts",
+    "tradition": "Biblical",
+    "plateNumber": "Plate III",
+    "image": "./assets/images/belphegor.jpg",
+    "rewardJson": "./rewards/belphegor.json",
+    "rewardPage": "./rewards/belphegor.html"
+  },
+  {
+    "id": "beelzebub",
+    "name": "Beelzebub",
+    "epithet": "Lord of Petty Banquets & Unchecked Appetites",
+    "tradition": "Biblical",
+    "plateNumber": "Plate IV",
+    "image": "./assets/images/beelzebub.jpg",
+    "rewardJson": "./rewards/beelzebub.json",
+    "rewardPage": "./rewards/beelzebub.html"
+  },
+  {
+    "id": "lilith",
+    "name": "Lilith",
+    "epithet": "Sovereign of Clean Exits & Unbothered Standards",
+    "tradition": "Apocryphal",
+    "plateNumber": "Plate V",
+    "image": "./assets/images/lilith.jpg",
+    "rewardJson": "./rewards/lilith.json",
+    "rewardPage": "./rewards/lilith.html"
+  },
+  {
+    "id": "mammon",
+    "name": "Mammon",
+    "epithet": "Treasurer of Side Hustles & Emotional ROI",
+    "tradition": "Biblical",
+    "plateNumber": "Plate VI",
+    "image": "./assets/images/mammon.jpg",
+    "rewardJson": "./rewards/mammon.json",
+    "rewardPage": "./rewards/mammon.html"
+  },
+  {
+    "id": "buer",
+    "name": "Buer",
+    "epithet": "President of Unsolicited Wellness Advice",
+    "tradition": "Grimoire",
+    "plateNumber": "Plate VII",
+    "image": null,
+    "rewardJson": "./rewards/buer.json",
+    "rewardPage": "./rewards/buer.html"
+  },
+  {
+    "id": "paimon",
+    "name": "Paimon",
+    "epithet": "King of Loud Entrances & Elite Networking",
+    "tradition": "Grimoire",
+    "plateNumber": "Plate VIII",
+    "image": null,
+    "rewardJson": "./rewards/paimon.json",
+    "rewardPage": "./rewards/paimon.html"
+  },
+  {
+    "id": "belial",
+    "name": "Belial",
+    "epithet": "Counsel for Weaponized Politeness",
+    "tradition": "Biblical",
+    "plateNumber": "Plate IX",
+    "image": null,
+    "rewardJson": "./rewards/belial.json",
+    "rewardPage": "./rewards/belial.html"
+  },
+  {
+    "id": "leviathan",
+    "name": "Leviathan",
+    "epithet": "Ancient Keeper of Grudges Since 2014",
+    "tradition": "Biblical",
+    "plateNumber": "Plate X",
+    "image": null,
+    "rewardJson": "./rewards/leviathan.json",
+    "rewardPage": "./rewards/leviathan.html"
+  },
+  {
+    "id": "astaroth",
+    "name": "Astaroth",
+    "epithet": "Grand Duke of Overthinking & Trivia",
+    "tradition": "Grimoire",
+    "plateNumber": "Plate XI",
+    "image": null,
+    "rewardJson": "./rewards/astaroth.json",
+    "rewardPage": "./rewards/astaroth.html"
+  },
+  {
+    "id": "azazel",
+    "name": "Azazel",
+    "epithet": "Original Scapegoat & Chaos Stylist",
+    "tradition": "Apocryphal",
+    "plateNumber": "Plate XII",
+    "image": null,
+    "rewardJson": "./rewards/azazel.json",
+    "rewardPage": "./rewards/azazel.html"
+  },
+  {
+    "id": "mephistopheles",
+    "name": "Mephistopheles",
+    "epithet": "Senior Partner, Fine Print Division",
+    "tradition": "Medieval Lore",
+    "plateNumber": "Plate XIII",
+    "image": null,
+    "rewardJson": "./rewards/mephistopheles.json",
+    "rewardPage": "./rewards/mephistopheles.html"
+  },
+  {
+    "id": "bifrons",
+    "name": "Bifrons",
+    "epithet": "Architect of 2 A.M. Furniture Rearranging",
+    "tradition": "Grimoire",
+    "plateNumber": "Plate XIV",
+    "image": null,
+    "rewardJson": "./rewards/bifrons.json",
+    "rewardPage": "./rewards/bifrons.html"
+  },
+  {
+    "id": "stolas",
+    "name": "Stolas",
+    "epithet": "Soft-Spoken Prince of Niche Hyperfixations",
+    "tradition": "Grimoire",
+    "plateNumber": "Plate XV",
+    "image": null,
+    "rewardJson": "./rewards/stolas.json",
+    "rewardPage": "./rewards/stolas.html"
+  },
+  {
+    "id": "abaddon",
+    "name": "Abaddon",
+    "epithet": "Patron of Burning Bridges & Fresh Tabs",
+    "tradition": "Biblical",
+    "plateNumber": "Plate XVI",
+    "image": null,
+    "rewardJson": "./rewards/abaddon.json",
+    "rewardPage": "./rewards/abaddon.html"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "id": "leviathan",
+  "plateNumber": "Plate X",
+  "folioRef": "Cat. 010 · Book of Job 41",
+  "name": "Leviathan",
+  "epithet": "Ancient Keeper of Grudges Since 2014",
+  "tradition": "Biblical",
+  "sourceText": "Job 41, Psalm 74:14 & Isaiah 27:1",
+  "summary": "Calm on the surface, monumental beneath it. You let minor insults sink politely into the abyss—where you catalogue them in crystal clarity for the next decade.",
+  "psychologyEssay": "In the Book of Job, God spends an entire majestic chapter bragging that nobody can put a fishhook in Leviathan’s nose. That uncatchable, ancient composure is your exact temperament. Linked by medieval theologians with Envy, you are intensely protective of your territory and remarkably patient. You rarely splash early; when you finally surface, everyone remembers the exact date they underestimated you.",
+  "canonQuirk": "Leviathan is described with armor-plated scales so tight that \"not even air can pass between them\"—basically the Bible’s definitive metaphor for refusing to take feedback.",
+  "modernHabitat": "Window seats during storms, unbothered silence after awkward jokes, and encyclopedic memory of past favors.",
+  "tellTaleSign": "Says \"oh, no worries at all!\" and quietly rotates the entire emotional tide six months later.",
+  "darkTriadRead": {
+    "charmStrategy": "Deep, oceanic calm that makes noisier people nervously over-explain themselves.",
+    "pettySuperpower": "Total recall of who skipped your birthday dinner in 2017.",
+    "selfSabotage": "Nursing a majestic grudge long after the other person forgot they even swam past."
+  },
+  "bestAllyId": "astaroth",
+  "archRivalId": "paimon",
+  "shareLine": "I got Leviathan — Ancient Keeper of Grudges Since 2014. No worries at all; I merely filed it underwater.",
+  "quote": "Shallow water makes the loudest noise. I prefer the pressure.",
+  "image": null,
+  "illustrationSlot": "assets/images/leviathan.jpg",
+  "palette": {
+    "bg": "#133742",
+    "bgSecondary": "#0a1e24",
+    "accent": "#2c8078",
+    "gold": "#c8b074",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 58,
+    "machiavellianism": 68,
+    "spite": 98,
+    "indolence": 52,
+    "pedantry": 50,
+    "appetite": 52
+  },
+  "rewardPage": "./rewards/leviathan.html"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "asmodeus",
+  "plateNumber": "Plate II",
+  "folioRef": "Cat. 002 · Book of Tobit",
+  "name": "Asmodeus",
+  "epithet": "King of Romantic Chaos & Good Lighting",
+  "tradition": "Biblical",
+  "sourceText": "Book of Tobit 3:8 & Testament of Solomon",
+  "summary": "High-drama, high-charm, and allergy-level intolerant of mediocre company. You never merely walk away from an awkward situation; you exit through velvet curtains with an unforgettable one-liner.",
+  "psychologyEssay": "Canonically notorious for ruining seven consecutive weddings in Tobit, Asmodeus is less a mindless villain than a fiercely theatrical perfectionist with impossibly high romantic standards. You possess a lethal mix of charisma, aesthetic discernment, and emotional impatience. If the vibe is dull, the playlist is bad, or the compliment sounds rehearsed, you will politely create a memorable subplot just to feel alive.",
+  "canonQuirk": "In the Testament of Solomon, Asmodeus is forced to help haul stone blocks for the Temple—yet spends the whole time boasting about which royal thrones he could unseat by Tuesday.",
+  "modernHabitat": "Candlelit wine bars, dramatic dinner-party debriefs, and admiring your reflection in parked car windows.",
+  "tellTaleSign": "Calls every mild inconvenience \"my villain origin story\" while looking suspiciously well-dressed.",
+  "darkTriadRead": {
+    "charmStrategy": "Eye contact that lasts exactly half a second longer than socially prudent.",
+    "pettySuperpower": "Making someone realize they are underdressed without once mentioning clothes.",
+    "selfSabotage": "Choosing the objectively funniest dramatic option over the peaceful five-minute text."
+  },
+  "bestAllyId": "azazel",
+  "archRivalId": "buer",
+  "shareLine": "I got Asmodeus — King of Romantic Chaos & Good Lighting. Sorry about your wedding, the seating chart was bleak.",
+  "quote": "Moderation is merely enthusiasm for people without good tailoring.",
+  "image": "./assets/images/asmodeus.jpg",
+  "illustrationSlot": "assets/images/asmodeus.jpg",
+  "palette": {
+    "bg": "#591e23",
+    "bgSecondary": "#301114",
+    "accent": "#235e4c",
+    "gold": "#d4af64",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 94,
+    "machiavellianism": 72,
+    "spite": 68,
+    "indolence": 44,
+    "pedantry": 38,
+    "appetite": 96
+  },
+  "rewardPage": "./rewards/asmodeus.html"
+}

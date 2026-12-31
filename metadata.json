@@ -1,0 +1,6 @@
+{
+  "name": "Infernal Compendium",
+  "description": "A lighthearted, darkly funny psychological personality quiz grounded in biblical, apocryphal, and medieval demon lore—featuring Titivillus and 15 other canon figures in rich museum-grade illustrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

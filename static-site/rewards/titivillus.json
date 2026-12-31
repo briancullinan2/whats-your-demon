@@ -1,0 +1,41 @@
+{
+  "id": "titivillus",
+  "plateNumber": "Plate I",
+  "folioRef": "Cat. 001 · Medieval Exempla",
+  "name": "Titivillus",
+  "epithet": "Patron of Dropped Syllables & Smug Corrections",
+  "tradition": "Medieval Lore",
+  "sourceText": "Caesarius of Heisterbach & Tractatus de Penitentia, c. 1220–1285",
+  "summary": "You are medieval monasticism’s favorite petty middle-manager: the demon who literally carries a burlap sack to collect skipped syllables, mumbled words, and every typo someone insists they definitely proofread.",
+  "psychologyEssay": "Your brand of chaos is quietly bureaucratic and deeply gratifying. While louder demons smash chariots or tempt kings, you prefer eavesdropping on sloppy meetings, quietly cataloging every mispronounced name, and waiting for the exact second someone says \"as per my last email\" with a comma splice. You do not actually want to burn the world down—you want to copy-edit it into humility and take the credit with a polite little smirk.",
+  "canonQuirk": "Monastic sermons warned that Titivillus had to haul back a thousand dropped words a day to avoid being punished by Lucifer—making him the first canon demon stressed out by a daily KPI.",
+  "modernHabitat": "Comment threads, style-guide debates, and sitting quietly in Zoom calls spotting broken slide alignment.",
+  "tellTaleSign": "Still remembers an incorrect \"their/there\" from a wedding toast three summers ago.",
+  "darkTriadRead": {
+    "charmStrategy": "Playing the harmless helpful editor while quietly keeping score of every blunder.",
+    "pettySuperpower": "Finding the one tiny missing syllable that collapses someone’s entire smug argument.",
+    "selfSabotage": "Spending forty-five minutes rewriting a three-word text so it sounds effortlessly unbothered."
+  },
+  "bestAllyId": "mephistopheles",
+  "archRivalId": "belphegor",
+  "shareLine": "I got Titivillus — patron demon of typos, dropped syllables, and smug proofreading. My burlap sack is already full.",
+  "quote": "I did not cause the error. I simply declined to stop it and kept the receipt.",
+  "image": "./assets/images/titivillus.jpg",
+  "illustrationSlot": "assets/images/titivillus.jpg",
+  "palette": {
+    "bg": "#1c2f4f",
+    "bgSecondary": "#0f1c33",
+    "accent": "#a63426",
+    "gold": "#c9a156",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 42,
+    "machiavellianism": 78,
+    "spite": 82,
+    "indolence": 34,
+    "pedantry": 98,
+    "appetite": 40
+  },
+  "rewardPage": "./rewards/titivillus.html"
+}

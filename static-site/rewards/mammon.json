@@ -1,0 +1,41 @@
+{
+  "id": "mammon",
+  "plateNumber": "Plate VI",
+  "folioRef": "Cat. 006 · Gospel of Matthew",
+  "name": "Mammon",
+  "epithet": "Treasurer of Side Hustles & Emotional ROI",
+  "tradition": "Biblical",
+  "sourceText": "Matthew 6:24 & Luke 16:13",
+  "summary": "Every favor has a spreadsheet, every compliment has a yield curve, and your affection is strictly reserved for appreciating assets—and maybe one very good tulip.",
+  "psychologyEssay": "Aramaic for \"wealth\" or \"that in which one puts trust,\" Mammon is less a cartoonish miser than a suave realist who quietly prices everything in the room. You understand leverage, scarcity, and why people suddenly value what they almost lost. You rarely raise your voice because you already know what everyone owes you—and you appreciate beauty most when it holds its resale value.",
+  "canonQuirk": "John Milton imagined Mammon in Paradise Lost literally staring down at Heaven’s golden pavement instead of admiring the angels—peak value-investor energy.",
+  "modernHabitat": "Estate auctions, dark walnut writing desks, and turning a relaxing hobby into a boutique consultancy.",
+  "tellTaleSign": "Calculates cost-per-wear out loud before giving someone a compliment on their jacket.",
+  "darkTriadRead": {
+    "charmStrategy": "Generosity framed cleanly enough that nobody forgets who financed the evening.",
+    "pettySuperpower": "Spotting the exact moment a trend peaks and quietly selling before the crash.",
+    "selfSabotage": "Treating a perfectly lovely Sunday afternoon like an underperforming asset."
+  },
+  "bestAllyId": "belial",
+  "archRivalId": "buer",
+  "shareLine": "I got Mammon — Treasurer of Side Hustles & Emotional ROI. Your apology is noted; please attach a forecast.",
+  "quote": "Time is money, and small talk is an unhedged liability.",
+  "image": "./assets/images/mammon.jpg",
+  "illustrationSlot": "assets/images/mammon.jpg",
+  "palette": {
+    "bg": "#1c3b2f",
+    "bgSecondary": "#0f211a",
+    "accent": "#b0842c",
+    "gold": "#dfbc6a",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 66,
+    "machiavellianism": 94,
+    "spite": 46,
+    "indolence": 42,
+    "pedantry": 68,
+    "appetite": 86
+  },
+  "rewardPage": "./rewards/mammon.html"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "azazel",
+  "plateNumber": "Plate XII",
+  "folioRef": "Cat. 012 · Leviticus 16 & 1 Enoch",
+  "name": "Azazel",
+  "epithet": "Original Scapegoat & Chaos Stylist",
+  "tradition": "Apocryphal",
+  "sourceText": "Leviticus 16:8 & Book of 1 Enoch 8:1–2",
+  "summary": "Simultaneously taught humanity how to forge swords and how to apply eyeliner—and then got blamed for everyone else’s terrible decisions. Honestly iconic.",
+  "psychologyEssay": "Between Leviticus’s desert scapegoat ritual and 1 Enoch’s glamorous fallen tutor of cosmetics, jewelry, and weaponry, Azazel embodies creative rebellion with impeccable aesthetic taste. You dislike boring rules, adore a bold silhouette, and have an uncanny talent for encouraging others to express their true feelings—right before casually stepping aside when management asks who started it.",
+  "canonQuirk": "1 Enoch accuses Azazel of inventing \"kohl, beautifying the eyelids, and all kinds of costly stones\" right alongside iron armor. Priorities clearly aligned.",
+  "modernHabitat": "Vintage boutiques, backstage dressing rooms, and innocently asking \"Wait, shouldn’t you just tell them how you really feel?\"",
+  "tellTaleSign": "Owns at least one dramatic coat specifically for \"errands.\"",
+  "darkTriadRead": {
+    "charmStrategy": "Making bad ideas sound stylish, liberated, and culturally necessary.",
+    "pettySuperpower": "Becoming the glamorous scapegoat while secretly knowing you had the most fun.",
+    "selfSabotage": "Handing someone the rhetorical match and acting shocked when the brunch catches fire."
+  },
+  "bestAllyId": "asmodeus",
+  "archRivalId": "astaroth",
+  "shareLine": "I got Azazel — Original Scapegoat & Chaos Stylist. Yes, I taught them eyeliner and swordplay, no I am not apologizing.",
+  "quote": "Every scandal needs a scapegoat. I simply prefer mine well-accessorized.",
+  "image": null,
+  "illustrationSlot": "assets/images/azazel.jpg",
+  "palette": {
+    "bg": "#6d3124",
+    "bgSecondary": "#3b1912",
+    "accent": "#2c586b",
+    "gold": "#deb768",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 84,
+    "machiavellianism": 66,
+    "spite": 74,
+    "indolence": 38,
+    "pedantry": 28,
+    "appetite": 88
+  },
+  "rewardPage": "./rewards/azazel.html"
+}

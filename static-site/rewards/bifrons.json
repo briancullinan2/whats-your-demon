@@ -1,0 +1,41 @@
+{
+  "id": "bifrons",
+  "plateNumber": "Plate XIV",
+  "folioRef": "Cat. 014 · Ars Goetia No. 46",
+  "name": "Bifrons",
+  "epithet": "Architect of 2 A.M. Furniture Rearranging",
+  "tradition": "Grimoire",
+  "sourceText": "Ars Goetia & Pseudomonarchia Daemonum",
+  "summary": "Teaches astronomy, geometry, and the sacred art of moving heavy things to slightly better spots after midnight—for vibes you cannot fully articulate.",
+  "psychologyEssay": "Classic grimoires claim Bifrons lights ghostly candles over tombs and cheerfully swaps corpses from one grave to another just to admire the layout, all while lecturing on geometry and precious stones. You are restless, nocturnal, and oddly methodical. Whenever life feels stuck, your first instinct is to reorganize the bookshelf, relabel the pantry, and solve the room’s spatial energy at 1:30 A.M.",
+  "canonQuirk": "Named after the Roman two-faced god Janus, Bifrons is practically canon for oscillating between \"I am deeply focused\" and \"let’s completely rearrange the living room right now.\"",
+  "modernHabitat": "Late-night craft desks, mood-lit apartment floors surrounded by tape measures, and twenty half-finished notebooks.",
+  "tellTaleSign": "Cannot sit down for an evening without subtly rotating a lamp three degrees to the left.",
+  "darkTriadRead": {
+    "charmStrategy": "Quiet eccentric focus that makes your weirdest 2 A.M. projects look oddly romantic.",
+    "pettySuperpower": "Moving one tiny object back to where it belongs until someone notices they cannot find it.",
+    "selfSabotage": "Starting a complete structural overhaul twenty minutes before bedtime."
+  },
+  "bestAllyId": "belphegor",
+  "archRivalId": "mammon",
+  "shareLine": "I got Bifrons — Architect of 2 A.M. Furniture Rearranging. Yes, the sofa looks much better three inches north.",
+  "quote": "Nothing is truly chaotic; it is simply arranged for the wrong century.",
+  "image": null,
+  "illustrationSlot": "assets/images/bifrons.jpg",
+  "palette": {
+    "bg": "#2b3945",
+    "bgSecondary": "#161e26",
+    "accent": "#b8863c",
+    "gold": "#dcc182",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 28,
+    "machiavellianism": 44,
+    "spite": 48,
+    "indolence": 74,
+    "pedantry": 84,
+    "appetite": 44
+  },
+  "rewardPage": "./rewards/bifrons.html"
+}

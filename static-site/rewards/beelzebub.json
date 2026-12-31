@@ -1,0 +1,41 @@
+{
+  "id": "beelzebub",
+  "plateNumber": "Plate IV",
+  "folioRef": "Cat. 004 · Second Kings & Gospels",
+  "name": "Beelzebub",
+  "epithet": "Lord of Petty Banquets & Unchecked Appetites",
+  "tradition": "Biblical",
+  "sourceText": "2 Kings 1:2 & Matthew 12:24",
+  "summary": "Host of the best table in the underworld and the sharpest gossip within three zip codes. You believe firmly that life is short, bread should be warm, and every group chat deserves a quiet instigator.",
+  "psychologyEssay": "Associated historically with Gluttony and literally nicknamed \"Lord of the Flies\" in a biblical pun on a Philistine deity, Beelzebub knows every pleasure is sweeter with a little theatrical commentary. You notice who wants the last fig, who pretends not to care about the drama, and who secretly prefers the richer dessert. Your generosity is real—you just enjoy being the undisputed curator of everyone’s cravings.",
+  "canonQuirk": "Scholars note \"Beelzebub\" started life as a glorious royal title (\"Lord of the High House\") before rival writers tweaked two consonants to make it mean \"Lord of Flies.\" Pure antique shade.",
+  "modernHabitat": "Charcuterie boards the size of coffee tables, late-night tasting menus, and the corner booth with the best sightlines.",
+  "tellTaleSign": "Says \"I’m not even hungry\" right before ordering four starters \"for the table.\"",
+  "darkTriadRead": {
+    "charmStrategy": "Feeding people something unforgettable until they willingly confess their secrets.",
+    "pettySuperpower": "Knowing the real reason two people stopped sitting next to each other before they do.",
+    "selfSabotage": "Saying yes to every invitation, second round, and questionable subplot on the menu."
+  },
+  "bestAllyId": "mammon",
+  "archRivalId": "abaddon",
+  "shareLine": "I got Beelzebub — Lord of Petty Banquets & Unchecked Appetites. Please pass the pomegranates and the gossip.",
+  "quote": "An appetite is merely honesty without the polite preamble.",
+  "image": "./assets/images/beelzebub.jpg",
+  "illustrationSlot": "assets/images/beelzebub.jpg",
+  "palette": {
+    "bg": "#401b30",
+    "bgSecondary": "#220e1a",
+    "accent": "#2b704e",
+    "gold": "#cfa95c",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 72,
+    "machiavellianism": 74,
+    "spite": 62,
+    "indolence": 70,
+    "pedantry": 24,
+    "appetite": 98
+  },
+  "rewardPage": "./rewards/beelzebub.html"
+}

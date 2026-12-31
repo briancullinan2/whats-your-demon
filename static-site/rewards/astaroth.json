@@ -1,0 +1,41 @@
+{
+  "id": "astaroth",
+  "plateNumber": "Plate XI",
+  "folioRef": "Cat. 011 · Ars Goetia No. 29",
+  "name": "Astaroth",
+  "epithet": "Grand Duke of Overthinking & Trivia",
+  "tradition": "Grimoire",
+  "sourceText": "Ars Goetia & Dictionnaire Infernal, 1818",
+  "summary": "Knows the past, the future, three obscure historical dates, and why you suddenly remembered an embarrassing comment from fourth grade at 11:42 P.M.",
+  "psychologyEssay": "Traditionally described as a crowned angel riding a polite little dragon while carrying a viper, Astaroth is the demon of deep archives, mathematics, and relentless foresight. Your mind runs three parallel tabs at once: historical precedent, current tension, and every hypothetical consequence. You are devastatingly insightful in a crisis and exhausting inside your own head on a quiet Tuesday.",
+  "canonQuirk": "Grimoires insist you hold a magic ring under your nose when talking to Astaroth because his breath is terrible—a suspiciously relatable detail for anyone who forgot to leave their desk for eight hours.",
+  "modernHabitat": "Wikipedia spirals at midnight, color-coded family trees, and accurately predicting breakups six months ahead.",
+  "tellTaleSign": "Begins reassuring sentences with \"Statistically speaking, there are four likely outcomes...\"",
+  "darkTriadRead": {
+    "charmStrategy": "Dropping one disarmingly exact observation that makes people assume you are psychic.",
+    "pettySuperpower": "Quietly watching someone make the exact mistake you predicted in March.",
+    "selfSabotage": "Running fourteen backup scenarios for a fifteen-minute coffee catch-up."
+  },
+  "bestAllyId": "leviathan",
+  "archRivalId": "azazel",
+  "shareLine": "I got Astaroth — Grand Duke of Overthinking & Trivia. I already ran the forecast for your response.",
+  "quote": "Hindsight is 20/20. Foresight is just anxiety with better citations.",
+  "image": null,
+  "illustrationSlot": "assets/images/astaroth.jpg",
+  "palette": {
+    "bg": "#2c2952",
+    "bgSecondary": "#18162e",
+    "accent": "#9c4e6b",
+    "gold": "#d8ba76",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 52,
+    "machiavellianism": 72,
+    "spite": 64,
+    "indolence": 60,
+    "pedantry": 86,
+    "appetite": 36
+  },
+  "rewardPage": "./rewards/astaroth.html"
+}

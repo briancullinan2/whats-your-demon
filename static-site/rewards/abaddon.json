@@ -1,0 +1,41 @@
+{
+  "id": "abaddon",
+  "plateNumber": "Plate XVI",
+  "folioRef": "Cat. 016 · Book of Revelation 9:11",
+  "name": "Abaddon",
+  "epithet": "Patron of Burning Bridges & Fresh Tabs",
+  "tradition": "Biblical",
+  "sourceText": "Revelation 9:11, Job 26:6 & Proverbs 15:11",
+  "summary": "Where others carefully untangle messy knots, you reach serenely for the shears. You treat decluttering, closing 84 browser tabs, and clean slates as a sacred calling.",
+  "psychologyEssay": "Hebrew for \"destruction\" or \"the place of ruin,\" Abaddon holds the key to the abyss in Revelation—yet psychologically represents your ruthless clarity about what has expired. You can tolerate chaos for months while observing patiently, then wake up one crisp Tuesday and delete the app, donate the sweater, resign politely, and feel nothing except glorious quiet.",
+  "canonQuirk": "Abaddon is one of the rare biblical figures given both a Hebrew name and a Greek translation (\"Apollyon\") right in the text—just to make sure nobody missed the vibe.",
+  "modernHabitat": "Empty white apartments, aggressively wiped inboxes, and throwing out expired spices with fierce joy.",
+  "tellTaleSign": "Gets a calm, terrifying glint in your eye whenever someone says \"maybe we should just start over from scratch.\"",
+  "darkTriadRead": {
+    "charmStrategy": "Minimalist decisiveness that feels mysteriously liberating to overwhelmed people.",
+    "pettySuperpower": "Walking away from sunk costs with zero sentimental drag.",
+    "selfSabotage": "Declaring a perfectly salvageable project \"beyond repair\" simply because a fresh blank page looked prettier."
+  },
+  "bestAllyId": "lilith",
+  "archRivalId": "belial",
+  "shareLine": "I got Abaddon — Patron of Burning Bridges & Fresh Tabs. I cleared the abyss and honestly it breathes so much better.",
+  "quote": "Clutter is just nostalgia refusing to sign the exit paperwork.",
+  "image": null,
+  "illustrationSlot": "assets/images/abaddon.jpg",
+  "palette": {
+    "bg": "#3f1e1a",
+    "bgSecondary": "#210e0c",
+    "accent": "#b8502e",
+    "gold": "#d6a960",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 60,
+    "machiavellianism": 50,
+    "spite": 88,
+    "indolence": 46,
+    "pedantry": 42,
+    "appetite": 24
+  },
+  "rewardPage": "./rewards/abaddon.html"
+}

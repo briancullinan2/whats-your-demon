@@ -1,0 +1,41 @@
+{
+  "id": "belial",
+  "plateNumber": "Plate IX",
+  "folioRef": "Cat. 009 · Dead Sea Scrolls & Corinthians",
+  "name": "Belial",
+  "epithet": "Counsel for Weaponized Politeness",
+  "tradition": "Biblical",
+  "sourceText": "Deuteronomy 13:13, 2 Corinthians 6:15 & War Scroll",
+  "summary": "Effortlessly fluent in corporate silk and diplomatic loopholes. You can deliver a devastating verdict while smiling warmly and asking how everyone’s weekend went.",
+  "psychologyEssay": "Originating from a Hebrew phrase for \"worthlessness\" or \"without yoke,\" Belial evolved in the grimoires into a dazzlingly articulate advocate with a voice like warm velvet. You are allergic to being told what to do, allergic to clumsy confrontations, and dangerously gifted at phrasing selfish preferences as \"what’s really best for alignment.\"",
+  "canonQuirk": "The Ars Goetia explicitly notes that Belial was created next after Lucifer—yet insists you bring him an offering first, or he will politely lie to your face all afternoon.",
+  "modernHabitat": "Boardrooms with frosted glass, polite escalation emails, and winning arguments via calm clarifying questions.",
+  "tellTaleSign": "Types \"just flagging this gently\" right before dismantling someone’s entire quarterly plan.",
+  "darkTriadRead": {
+    "charmStrategy": "Smooth, unruffled eloquence that makes pushback sound strangely impolite.",
+    "pettySuperpower": "Winning a dispute so gracefully that the other person thanks you afterwards.",
+    "selfSabotage": "Negotiating even casual weekend brunch plans like a sovereign peace treaty."
+  },
+  "bestAllyId": "mammon",
+  "archRivalId": "abaddon",
+  "shareLine": "I got Belial — Counsel for Weaponized Politeness. Per my previous smile, we are doing this my way.",
+  "quote": "Never raise your voice when a well-placed footnote will do the heavy lifting.",
+  "image": null,
+  "illustrationSlot": "assets/images/belial.jpg",
+  "palette": {
+    "bg": "#2b2438",
+    "bgSecondary": "#171221",
+    "accent": "#9c7834",
+    "gold": "#d8bc78",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 74,
+    "machiavellianism": 98,
+    "spite": 60,
+    "indolence": 46,
+    "pedantry": 72,
+    "appetite": 54
+  },
+  "rewardPage": "./rewards/belial.html"
+}

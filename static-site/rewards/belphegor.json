@@ -1,0 +1,41 @@
+{
+  "id": "belphegor",
+  "plateNumber": "Plate III",
+  "folioRef": "Cat. 003 · Demonology of Binsfeld",
+  "name": "Belphegor",
+  "epithet": "Architect of Ingenious Shortcuts",
+  "tradition": "Biblical",
+  "sourceText": "Numbers 25:3 (Baal-Peor) & Peter Binsfeld’s Classification, 1589",
+  "summary": "Why work twelve honest hours when you can spend three hours inventing an absurdly clever machine that makes it look like you worked twelve? You are the patron saint of weaponized efficiency.",
+  "psychologyEssay": "Classical grimoires credit Belphegor with tempting humanity through ingenious discoveries and sudden wealth—all while representing Sloth. That paradox is your exact soul. You are not unmotivated; you are deeply offended by unnecessary friction. Give you a messy process and you will invent an elegant shortcut, brew yourself a very nice cup of tea, and disappear before anyone asks you to maintain the spreadsheet.",
+  "canonQuirk": "Old lore claims Belphegor was sent to Earth to check whether happy marriages actually existed, and rushed back to Hell early because listening to the complaints sounded exhausting.",
+  "modernHabitat": "Velvet desk chairs, three-monitor automation rabbit holes, and declining meetings with \"let’s handle this async.\"",
+  "tellTaleSign": "Will spend an entire Sunday writing a script to avoid five minutes of manual clicking.",
+  "darkTriadRead": {
+    "charmStrategy": "Looking so calm and cozy that everyone assumes you already handled the emergency.",
+    "pettySuperpower": "Solving in four minutes what a committee argued about for two quarters.",
+    "selfSabotage": "Abandoning a genius invention at 92% completion because wrapping it up feels clingy."
+  },
+  "bestAllyId": "bifrons",
+  "archRivalId": "titivillus",
+  "shareLine": "I got Belphegor — Architect of Ingenious Shortcuts. Working hard is a myth invented by people without brass astrolabes.",
+  "quote": "Necessity is the mother of invention. Mild annoyance at standing up is the father.",
+  "image": "./assets/images/belphegor.jpg",
+  "illustrationSlot": "assets/images/belphegor.jpg",
+  "palette": {
+    "bg": "#234232",
+    "bgSecondary": "#14261d",
+    "accent": "#b88227",
+    "gold": "#dfbc74",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 34,
+    "machiavellianism": 64,
+    "spite": 32,
+    "indolence": 98,
+    "pedantry": 62,
+    "appetite": 72
+  },
+  "rewardPage": "./rewards/belphegor.html"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mephistopheles",
+  "plateNumber": "Plate XIII",
+  "folioRef": "Cat. 013 · Faustian Chapbooks, 1587",
+  "name": "Mephistopheles",
+  "epithet": "Senior Partner, Fine Print Division",
+  "tradition": "Medieval Lore",
+  "sourceText": "Historia von D. Johann Fausten, 1587 & Marlowe / Goethe",
+  "summary": "Wry, impeccably skeptical, and genuinely fond of reading Section 14(b) of the Terms & Conditions. You do not trick people—you let their own impatience do the paperwork.",
+  "psychologyEssay": "Historically a literary companion to biblical demonology rather than a screaming beast, Mephistopheles is dry wit distilled into contract law. You are fascinated by human rationalization: the way people insist \"this time is different\" while signing something absurd. You offer clear caveats, devastatingly funny commentary, and just enough intellectual charm to stay invited to the dinner.",
+  "canonQuirk": "Unlike flashier rivals, Mephistopheles famously complains about having to fulfill ridiculous errands for Faust—essentially inventing the overworked senior associate archetype.",
+  "modernHabitat": "Independent bookshops, espresso bars, and screenshotting wildly optimistic terms before someone deletes them.",
+  "tellTaleSign": "Raises one eyebrow and murmurs \"Interesting choice\" instead of directly stopping a friend.",
+  "darkTriadRead": {
+    "charmStrategy": "Brutal honesty delivered with such dry amusement people assume you are joking.",
+    "pettySuperpower": "Quoting someone’s own exact phrasing back to them three weeks later.",
+    "selfSabotage": "Observing life from the footnotes instead of trusting a single un-ironic feeling."
+  },
+  "bestAllyId": "titivillus",
+  "archRivalId": "beelzebub",
+  "shareLine": "I got Mephistopheles — Senior Partner, Fine Print Division. Please initial beside your mild regrets.",
+  "quote": "I never write a trap. People insist on dictating the clauses themselves.",
+  "image": null,
+  "illustrationSlot": "assets/images/mephistopheles.jpg",
+  "palette": {
+    "bg": "#32302d",
+    "bgSecondary": "#1c1b19",
+    "accent": "#942b20",
+    "gold": "#c7a458",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 56,
+    "machiavellianism": 92,
+    "spite": 70,
+    "indolence": 44,
+    "pedantry": 92,
+    "appetite": 46
+  },
+  "rewardPage": "./rewards/mephistopheles.html"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "buer",
+  "plateNumber": "Plate VII",
+  "folioRef": "Cat. 007 · Pseudomonarchia Daemonum",
+  "name": "Buer",
+  "epithet": "President of Unsolicited Wellness Advice",
+  "tradition": "Grimoire",
+  "sourceText": "Johann Weyer’s Pseudomonarchia Daemonum, 1577 & Ars Goetia",
+  "summary": "Famously depicted as a five-legged lion wheel who teaches moral philosophy, logic, and herbal teas—you are the alarmingly wholesome demon who fixes your friends’ posture mid-rant.",
+  "psychologyEssay": "In a pantheon of tempters and conspirators, Buer is delightfully weird: he refuses to do petty harm and instead insists on teaching ethics, natural philosophy, and good herbal remedies. Your dark-triad edge is benevolent smugness. You are genuinely helpful, faintly terrifying when dispensing common sense, and deeply convinced everyone’s crisis could be solved by magnesium, boundaries, and reading Aristotle.",
+  "canonQuirk": "Historical woodcuts show Buer as a lion’s head ringed by five goat legs spinning like a cartwheel—meaning he rolls into every room with zero ergonomic dignity and 100% confidence.",
+  "modernHabitat": "Apothecary shops, farmers markets at 7:45 A.M., and bringing unsolicited ginger chews to drama.",
+  "tellTaleSign": "Asks \"Have you drunk water today?\" immediately after hearing a devastating confession.",
+  "darkTriadRead": {
+    "charmStrategy": "Being so aggressively reasonable that anyone mad at you looks unhinged.",
+    "pettySuperpower": "Diagnosing the exact root cause of a friend’s drama in one calm sentence.",
+    "selfSabotage": "Rolling in to give a lecture when the group strictly wanted reckless validation."
+  },
+  "bestAllyId": "stolas",
+  "archRivalId": "asmodeus",
+  "shareLine": "I got Buer — President of Unsolicited Wellness Advice (and a five-legged lion wheel). Please drink water and read Kant.",
+  "quote": "I would gladly tempt you into sin, but your sleep schedule is already chaotic enough.",
+  "image": null,
+  "illustrationSlot": "assets/images/buer.jpg",
+  "palette": {
+    "bg": "#2c4c3e",
+    "bgSecondary": "#182b23",
+    "accent": "#b67d2a",
+    "gold": "#e0be70",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 46,
+    "machiavellianism": 36,
+    "spite": 26,
+    "indolence": 28,
+    "pedantry": 78,
+    "appetite": 40
+  },
+  "rewardPage": "./rewards/buer.html"
+}
