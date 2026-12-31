@@ -1,0 +1,41 @@
+{
+  "id": "crowley",
+  "plateNumber": "Plate XVIII",
+  "folioRef": "Cat. 018 · Modern Crossroads & Comedy Canon",
+  "name": "Crowley",
+  "epithet": "Snarky Deal-Maker & Secret Softie",
+  "tradition": "Pop Culture",
+  "sourceText": "Crossroads Blues Folklore & British Satirical Fantasy",
+  "summary": "Cool dark sunglasses, dry commentary, impeccable complaints about traffic—and somehow you are the first person who shows up when someone actually needs rescuing.",
+  "psychologyEssay": "Modern pop culture reinvented the crossroads tempter as a delightfully reluctant cynic who acts allergic to sentimentality while secretly watering every houseplant in sight. You love a clever loophole, despise pointless bureaucracy, and cultivate a razor-sharp exterior purely to protect a shockingly decent heart.",
+  "canonQuirk": "Classic pop-culture Crowley lore famously insists that yelling sternly at houseplants produces the lushest leaves in town—basically tough-love gardening as a lifestyle.",
+  "modernHabitat": "Vintage convertibles, rainy cafés, and muttering sarcastic running commentary during every movie.",
+  "tellTaleSign": "Complains loudly about doing a favor while already halfway across town handling it perfectly.",
+  "darkTriadRead": {
+    "charmStrategy": "Effortless dry wit that makes caring look accidentally cool.",
+    "pettySuperpower": "Doing the bare minimum of evil paperwork while technically remaining on every good list.",
+    "selfSabotage": "Pretending you do not care about people until they accidentally believe you."
+  },
+  "bestAllyId": "belphegor",
+  "archRivalId": "titivillus",
+  "shareLine": "I got Crowley — Snarky Deal-Maker & Secret Softie. My plants are terrified and my heart is inconveniently intact.",
+  "quote": "I did not volunteer to save the day. I simply hated how badly everyone else was handling it.",
+  "image": "./assets/images/crowley.jpg",
+  "illustrationSlot": "assets/images/crowley.jpg",
+  "palette": {
+    "bg": "#1c2426",
+    "bgSecondary": "#0f1415",
+    "accent": "#28664e",
+    "gold": "#d4aa5a",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 58,
+    "machiavellianism": 76,
+    "spite": 54,
+    "indolence": 82,
+    "pedantry": 48,
+    "appetite": 68
+  },
+  "rewardPage": "./rewards/crowley.html"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "mazikeen",
+  "plateNumber": "Plate XIX",
+  "folioRef": "Cat. 019 · Comic Mythology & Modern Fantasy",
+  "name": "Mazikeen",
+  "epithet": "Fierce Lieutenant of Zero Sugar-Coating",
+  "tradition": "Pop Culture",
+  "sourceText": "The Sandman Graphic Novels & Talmudic Folklore",
+  "summary": "Loyal to the absolute core, allergic to fake politeness, and widely trusted to tell your friends the exact uncomfortable truth nobody else is brave enough to say aloud.",
+  "psychologyEssay": "Derived from ancient lore for protective-yet-fierce spirits and immortalized in modern graphic novels as Lilith’s devoted warrior-companion, Mazikeen skips diplomatic padding entirely. You value grit, clarity, and people who keep their promises. You do not flatter strangers, yet the few people inside your inner circle know you would walk through fire for them before breakfast.",
+  "canonQuirk": "In modern pop lore, Mazikeen pairs formidable supernatural steel with deadpan humor about ordinary errands—proving even legendary bodyguards get annoyed by bad tippers.",
+  "modernHabitat": "Front-row seats, direct honest phone calls, and being the friend everyone texts when someone wrongs them.",
+  "tellTaleSign": "Answers \"How does this look?\" with total unvarnished honesty in under half a second.",
+  "darkTriadRead": {
+    "charmStrategy": "Unshakable authenticity—nobody ever has to guess what you really think.",
+    "pettySuperpower": "Spotting a fake compliment across a crowded room and shutting it down with one raised eyebrow.",
+    "selfSabotage": "Treating gentle diplomacy like suspicious cowardice when a softer touch would win faster."
+  },
+  "bestAllyId": "lilith",
+  "archRivalId": "belial",
+  "shareLine": "I got Mazikeen — Fierce Lieutenant of Zero Sugar-Coating. Consider yourself warned and fiercely defended.",
+  "quote": "Polite lies just waste two people’s evenings.",
+  "image": null,
+  "illustrationSlot": "assets/images/mazikeen.jpg",
+  "palette": {
+    "bg": "#2c1922",
+    "bgSecondary": "#160c11",
+    "accent": "#9e2e36",
+    "gold": "#d4b36d",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 56,
+    "machiavellianism": 42,
+    "spite": 86,
+    "indolence": 22,
+    "pedantry": 44,
+    "appetite": 52
+  },
+  "rewardPage": "./rewards/mazikeen.html"
+}

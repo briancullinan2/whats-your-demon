@@ -1,0 +1,41 @@
+{
+  "id": "samael",
+  "plateNumber": "Plate XXIV",
+  "folioRef": "Cat. 024 · Talmudic Lore & Pop Fantasy",
+  "name": "Samael",
+  "epithet": "Silver-Tongued Prosecutor & Plot-Twist Specialist",
+  "tradition": "Pop Culture",
+  "sourceText": "Midrashic Tradition & Contemporary Fantasy Literature",
+  "summary": "You treat every rule, rumor, and confident speech like a courtroom exhibit—sharp, charming, relentlessly curious, and secretly proud when you uncover the plot twist nobody saw coming.",
+  "psychologyEssay": "Traditionally described as an accusing angel with a silver tongue who stress-tests human sincerity, Samael shows up across modern fantasy as the clever strategist walking the razor line between order and rebellion. You are brilliant under pressure, suspicious of easy clichés, and thrive when stakes are crisp.",
+  "canonQuirk": "Older texts paint Samael not as a blind villain, but as the heaven-appointed devil’s prosecutor whose job is basically asking tough follow-up questions during performance reviews.",
+  "modernHabitat": "High-stakes trivia nights, sharp cross-examinations over dinner, and reading contracts for fun.",
+  "tellTaleSign": "Smiles quietly and asks \"Wait—let’s test that assumption for ten seconds\" right before dismantling it.",
+  "darkTriadRead": {
+    "charmStrategy": "Crisp intellectual sparkle that makes debates feel like a sport worth watching.",
+    "pettySuperpower": "Spotting the single hidden loophole nobody noticed in the group plan.",
+    "selfSabotage": "Turning a relaxed casual check-in into an appellate hearing."
+  },
+  "bestAllyId": "belial",
+  "archRivalId": "lucifer",
+  "shareLine": "I got Samael — Silver-Tongued Prosecutor & Plot-Twist Specialist. Please submit your excuse in writing.",
+  "quote": "I do not dislike optimism. I simply prefer cross-examining it first.",
+  "image": null,
+  "illustrationSlot": "assets/images/samael.jpg",
+  "palette": {
+    "bg": "#2c2238",
+    "bgSecondary": "#16101d",
+    "accent": "#a3352b",
+    "gold": "#d8b772",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 76,
+    "machiavellianism": 92,
+    "spite": 72,
+    "indolence": 34,
+    "pedantry": 82,
+    "appetite": 48
+  },
+  "rewardPage": "./rewards/samael.html"
+}

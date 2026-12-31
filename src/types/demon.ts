@@ -12,7 +12,8 @@ export type DemonTradition =
   | 'Biblical'
   | 'Apocryphal'
   | 'Medieval Lore'
-  | 'Grimoire';
+  | 'Grimoire'
+  | 'Pop Culture';
 
 export type MedallionKind =
   | 'titivillus'
@@ -30,7 +31,17 @@ export type MedallionKind =
   | 'mephistopheles'
   | 'bifrons'
   | 'stolas'
-  | 'abaddon';
+  | 'abaddon'
+  | 'lucifer'
+  | 'crowley'
+  | 'mazikeen'
+  | 'pazuzu'
+  | 'baphomet'
+  | 'chernabog'
+  | 'krampus'
+  | 'samael'
+  | 'alastor'
+  | 'mara';
 
 export interface DarkTriadRead {
   charmStrategy: string;

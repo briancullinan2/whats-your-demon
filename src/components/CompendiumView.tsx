@@ -17,6 +17,7 @@ const FILTERS: FilterOption[] = [
   'Apocryphal',
   'Medieval Lore',
   'Grimoire',
+  'Pop Culture',
   'Discovered',
 ];
 
@@ -46,8 +47,9 @@ export function CompendiumView({
             The Illuminated Compendium
           </h1>
           <p className="text-base leading-relaxed text-[var(--color-ink-muted)]">
-            Every possible outcome from the quiz—six painted headline portraits and ten gilded
-            illuminated folio plates drawn from biblical scripture, apocrypha, and medieval lore.
+            Every possible outcome from the quiz—twelve painted portraits blending character and
+            classic symbology, plus fourteen gilded anthropomorphized folio plates across scripture,
+            folklore, and pop culture.
           </p>
         </div>
 

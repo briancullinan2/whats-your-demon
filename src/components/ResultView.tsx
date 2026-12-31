@@ -265,7 +265,7 @@ export function ResultView({
             onClick={onBrowseCompendium}
             className="text-sm font-medium text-[var(--color-ink-muted)] border-b border-[var(--color-rule-strong)] pb-0.5 hover:border-[var(--color-vermilion)] hover:text-[var(--color-vermilion)] transition-colors cursor-pointer"
           >
-            Inspect all 16 canon demons
+            Inspect all 26 canon &amp; pop-culture demons
           </button>
         </div>
 

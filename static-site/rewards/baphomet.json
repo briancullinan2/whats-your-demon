@@ -1,0 +1,41 @@
+{
+  "id": "baphomet",
+  "plateNumber": "Plate XXI",
+  "folioRef": "Cat. 021 · 19th-Century Occult & Pop Icon",
+  "name": "Baphomet",
+  "epithet": "Balanced Contrarian & Devil’s Advocate",
+  "tradition": "Pop Culture",
+  "sourceText": "Eliphas Lévi’s Dogme et Rituel, 1856 & Modern Pop Iconography",
+  "summary": "Solve et Coagula, both hands pointing opposite directions, calm half-smile. You genuinely believe every fiery argument needs a cooler voice asking, “Well, have we considered the opposite?”",
+  "psychologyEssay": "Immortalized by 19th-century illustrator Eliphas Lévi as a symbol of harmony between opposites—light and dark, reason and instinct—Baphomet became pop culture’s favorite emblem of playful skepticism. You cannot resist balancing a lopsided room. Whenever everyone agrees too quickly, your internal compass nudges you to raise one calm finger and offer the fascinating counterpoint.",
+  "canonQuirk": "Despite starring on endless spooky posters, Lévi’s original drawing wasn’t even a villain—it was an elaborate visual diagram about equilibrium and critical thinking.",
+  "modernHabitat": "Book clubs, late-night porch philosophy, and refusing to pick a side until both are rigorously grilled.",
+  "tellTaleSign": "Begins half your best points with \"To be completely fair to the opposing theory...\"",
+  "darkTriadRead": {
+    "charmStrategy": "Serene objectivity that makes impassioned partisans wonder if you know something they do not.",
+    "pettySuperpower": "Deflating dogmatic hype in one symmetrical, calmly phrased question.",
+    "selfSabotage": "Playing devil’s advocate on a harmless movie debate until nobody remembers who originally liked it."
+  },
+  "bestAllyId": "mephistopheles",
+  "archRivalId": "paimon",
+  "shareLine": "I got Baphomet — Balanced Contrarian & Devil’s Advocate. Have you considered both sides of this brunch menu?",
+  "quote": "Every absolute truth deserves a polite cross-examination.",
+  "image": null,
+  "illustrationSlot": "assets/images/baphomet.jpg",
+  "palette": {
+    "bg": "#233238",
+    "bgSecondary": "#111a1e",
+    "accent": "#8c6b32",
+    "gold": "#dcc07a",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 52,
+    "machiavellianism": 74,
+    "spite": 38,
+    "indolence": 54,
+    "pedantry": 84,
+    "appetite": 44
+  },
+  "rewardPage": "./rewards/baphomet.html"
+}

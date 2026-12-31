@@ -1,0 +1,41 @@
+{
+  "id": "chernabog",
+  "plateNumber": "Plate XXII",
+  "folioRef": "Cat. 022 · Slavic Folklore & Animation Classic",
+  "name": "Chernabog",
+  "epithet": "Conductor of Dramatic Midnight Playlists",
+  "tradition": "Pop Culture",
+  "sourceText": "Slavic Mythology & Classic Symphonic Animation",
+  "summary": "Zero small gestures, full orchestral swells, and a deep appreciation for mountain-top brooding. You turn mundane rainy Tuesdays into an unforgettable third act.",
+  "psychologyEssay": "Famous from classical animation where a colossal winged sovereign conducts ghosts across Bald Mountain to Mussorgsky’s thunderous score, Chernabog is pure theatrical grandeur—with a surprisingly disciplined curfew (he politely wraps everything up the moment morning bells chime). You adore big moods, dramatic pauses, and making ordinary gatherings feel cinematic.",
+  "canonQuirk": "Notice in the famous Bald Mountain sequence he actually stops immediately and goes politely back to sleep at sunrise—basically the world’s earliest advocate of strict sleep boundaries.",
+  "modernHabitat": "Driving alone with epic film scores blasting, twilight hikes, and hosting memorable Halloween dinners.",
+  "tellTaleSign": "Picks restaurant seating strictly by view and dramatic background lighting.",
+  "darkTriadRead": {
+    "charmStrategy": "Unmistakable main-character atmosphere that makes everyone feel like part of a bigger story.",
+    "pettySuperpower": "Ending any awkward moment simply by cueing up the right song.",
+    "selfSabotage": "Making a three-day cold feel like the final winter of a prestige drama."
+  },
+  "bestAllyId": "asmodeus",
+  "archRivalId": "buer",
+  "shareLine": "I got Chernabog — Conductor of Dramatic Midnight Playlists. Wrapping the symphony strictly at dawn.",
+  "quote": "Life is far too brief for background music with no brass section.",
+  "image": null,
+  "illustrationSlot": "assets/images/chernabog.jpg",
+  "palette": {
+    "bg": "#1f1e36",
+    "bgSecondary": "#100f1f",
+    "accent": "#7a2f46",
+    "gold": "#c8b074",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 94,
+    "machiavellianism": 44,
+    "spite": 64,
+    "indolence": 60,
+    "pedantry": 34,
+    "appetite": 78
+  },
+  "rewardPage": "./rewards/chernabog.html"
+}

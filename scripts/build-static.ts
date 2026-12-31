@@ -817,14 +817,30 @@ function renderArtworkBlock(demon: DemonProfile, hasImage: boolean, prefix: stri
 </div>`;
   }
   return `<div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/${demon.id}.jpg and update rewards/${demon.id}.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, ${demon.palette.bg} 0%, ${demon.palette.bgSecondary} 100%);color:${demon.palette.inkOnBg};">
-    <div class="medallion-inner" style="border-color:${demon.palette.gold}88;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:${demon.palette.gold};text-transform:uppercase;">${escapeHtml(demon.plateNumber)}</span>
-      <div class="medallion-initial" style="border-color:${demon.palette.gold};color:${demon.palette.gold};">${escapeHtml(demon.name.charAt(0))}</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">${escapeHtml(demon.name)}</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:${demon.palette.gold};margin-top:4px;">${escapeHtml(demon.tradition)}</div>
-    </div>
+  <!-- Drop a custom illustration at assets/images/${demon.id}.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, ${demon.palette.bg} 0%, ${demon.palette.bgSecondary} 100%);color:${demon.palette.inkOnBg};padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="${escapeHtml(demon.name)} combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="${demon.palette.gold}" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="${demon.palette.gold}" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="${demon.palette.gold}" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">${escapeHtml(demon.plateNumber.toUpperCase())}</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="${demon.palette.gold}" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="${demon.palette.gold}" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="${demon.palette.gold}" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="${demon.palette.accent}" fill-opacity="0.62" stroke="${demon.palette.gold}" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="${demon.palette.accent}" fill-opacity="0.62" stroke="${demon.palette.gold}" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="${demon.palette.bgSecondary}" stroke="${demon.palette.gold}" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="${demon.palette.gold}" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="${demon.palette.gold}" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="${demon.palette.gold}" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="${demon.palette.gold}" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="${demon.palette.accent}" fill-opacity="0.72" stroke="${demon.palette.gold}" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="${demon.palette.gold}" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">${escapeHtml(demon.name.charAt(0))}</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="${demon.palette.gold}" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="${demon.palette.inkOnBg}" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">${escapeHtml(demon.name)}</text>
+      <text x="150" y="352" text-anchor="middle" fill="${demon.palette.gold}" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">${escapeHtml(demon.tradition)}</text>
+    </svg>
   </div>
 </div>`;
 }
@@ -1232,7 +1248,7 @@ function build(): void {
       </p>
       <div class="actions-row" style="margin-top:16px;">
         <button id="copy-share-btn" type="button" class="btn btn-primary" data-share="${escapeHtml(demon.shareLine)}">Copy share text</button>
-        <a class="btn btn-secondary" href="../compendium.html">All 16 demons</a>
+        <a class="btn btn-secondary" href="../compendium.html">All ${DEMONS.length} demons</a>
       </div>
     </div>
 
@@ -1309,47 +1325,47 @@ function build(): void {
 
   // Build index.html (Landing page)
   const titivillus = demonById['titivillus'];
-  const lilith = demonById['lilith'];
-  const asmodeus = demonById['asmodeus'];
-  const featured = DEMONS.slice(0, 6);
+  const azazel = demonById['azazel'];
+  const lucifer = demonById['lucifer'];
+  const featured = DEMONS.filter((d) => Boolean(imageExistsMap.get(d.id)));
 
   const indexBody = `<section class="container">
   <div class="hero">
     <div>
-      <p class="eyebrow">Illustrated Personality Rubric · ${DEMONS.length} Canon Figures</p>
-      <h1>Which biblical demon matches your questionable motives?</h1>
+      <p class="eyebrow">Illustrated Personality Rubric · ${DEMONS.length} Canon &amp; Pop-Culture Figures</p>
+      <h1>Which biblical or pop-culture demon matches your motives?</h1>
       <p class="lead">
-        Forget generic “cunning trickster foxes” and gloomy woodcuts. Answer twelve oddly
-        psychological questions to meet your actual canon counterpart—from Titivillus, patron
-        saint of dropped syllables, to Asmodeus, king of dramatic exits.
+        Forget generic “cunning trickster foxes” and gloomy woodcuts. Answer fourteen everyday
+        questions packed with subtle psychological trickery to meet your match—from Titivillus
+        and cosmic Azazel to Lucifer, Crowley, Buer, and Stolas.
       </p>
       <div class="actions-row">
         <a class="btn btn-primary" href="./quiz.html">Start the Quiz</a>
-        <a class="text-link" href="./compendium.html">Browse all 16 demons</a>
+        <a class="text-link" href="./compendium.html">Browse all ${DEMONS.length} demons</a>
       </div>
     </div>
 
     <div class="triptych">
-      <a href="./rewards/lilith.html">
-        ${renderArtworkBlock(lilith, Boolean(imageExistsMap.get('lilith')), './')}
-        <div class="triptych-caption">Lilith</div>
-        <div class="triptych-sub">Plate V</div>
+      <a href="./rewards/azazel.html">
+        ${renderArtworkBlock(azazel, Boolean(imageExistsMap.get('azazel')), './')}
+        <div class="triptych-caption">Azazel</div>
+        <div class="triptych-sub">Plate XII</div>
       </a>
       <a class="triptych-center" href="./rewards/titivillus.html">
         ${renderArtworkBlock(titivillus, Boolean(imageExistsMap.get('titivillus')), './')}
         <div class="triptych-caption">Titivillus</div>
         <div class="triptych-sub" style="color:var(--vermilion);">Plate I · Featured</div>
       </a>
-      <a href="./rewards/asmodeus.html">
-        ${renderArtworkBlock(asmodeus, Boolean(imageExistsMap.get('asmodeus')), './')}
-        <div class="triptych-caption">Asmodeus</div>
-        <div class="triptych-sub">Plate II</div>
+      <a href="./rewards/lucifer.html">
+        ${renderArtworkBlock(lucifer, Boolean(imageExistsMap.get('lucifer')), './')}
+        <div class="triptych-caption">Lucifer</div>
+        <div class="triptych-sub">Plate XVII</div>
       </a>
     </div>
   </div>
 
   <div class="ribbon">
-    <div><span class="font-mono">16 canon figures</span> · 12 psychological questions · Zero generic demon foxes</div>
+    <div><span class="font-mono">${DEMONS.length} unique figures</span> · 14 everyday questions · ${featured.length} painted portraits</div>
     <div class="font-mono">Standalone static edition · Direct link friendly</div>
   </div>
 </section>
@@ -1357,10 +1373,10 @@ function build(): void {
 <section class="container section">
   <div class="section-header">
     <div>
-      <p class="eyebrow">Painted Gallery · Plates I–VI</p>
-      <h2>Six headline portraits from the court</h2>
+      <p class="eyebrow">Painted Gallery · ${featured.length} Character &amp; Symbology Plates</p>
+      <h2>Twelve illustrated portraits combining character &amp; lore</h2>
     </div>
-    <a class="text-link" href="./compendium.html">View all 16 separate reward pages</a>
+    <a class="text-link" href="./compendium.html">View all ${DEMONS.length} separate reward pages</a>
   </div>
   <div class="grid-3">
     ${featured
@@ -1379,8 +1395,8 @@ function build(): void {
   fs.writeFileSync(
     path.join(OUT_DIR, 'index.html'),
     renderPageShell({
-      title: 'Infernal Compendium — Biblical Demon Personality Quiz',
-      description: 'A lighthearted, darkly funny biblical and medieval demon lore personality quiz. No sign-up required.',
+      title: 'Infernal Compendium — Biblical & Pop-Culture Demon Personality Quiz',
+      description: 'A lighthearted, darkly funny biblical, medieval, and pop-culture demon personality quiz. No sign-up required.',
       body: indexBody,
       active: 'home',
       prefix: './',
@@ -1397,7 +1413,7 @@ function build(): void {
     </div>
   </div>
   <div class="filter-bar" role="tablist" aria-label="Filter demons by tradition">
-    ${['All', 'Biblical', 'Apocryphal', 'Medieval Lore', 'Grimoire']
+    ${['All', 'Biblical', 'Apocryphal', 'Medieval Lore', 'Grimoire', 'Pop Culture']
       .map(
         (tab, i) =>
           `<button type="button" class="filter-btn${i === 0 ? ' active' : ''}" data-filter="${escapeHtml(tab)}">${escapeHtml(tab)}</button>`

@@ -20,7 +20,7 @@
   "archRivalId": "asmodeus",
   "shareLine": "I got Buer — President of Unsolicited Wellness Advice (and a five-legged lion wheel). Please drink water and read Kant.",
   "quote": "I would gladly tempt you into sin, but your sleep schedule is already chaotic enough.",
-  "image": null,
+  "image": "./assets/images/buer.jpg",
   "illustrationSlot": "assets/images/buer.jpg",
   "palette": {
     "bg": "#2c4c3e",

@@ -65,7 +65,7 @@
     "epithet": "President of Unsolicited Wellness Advice",
     "tradition": "Grimoire",
     "plateNumber": "Plate VII",
-    "image": null,
+    "image": "./assets/images/buer.jpg",
     "rewardJson": "./rewards/buer.json",
     "rewardPage": "./rewards/buer.html"
   },
@@ -95,7 +95,7 @@
     "epithet": "Ancient Keeper of Grudges Since 2014",
     "tradition": "Biblical",
     "plateNumber": "Plate X",
-    "image": null,
+    "image": "./assets/images/leviathan.jpg",
     "rewardJson": "./rewards/leviathan.json",
     "rewardPage": "./rewards/leviathan.html"
   },
@@ -115,7 +115,7 @@
     "epithet": "Original Scapegoat & Chaos Stylist",
     "tradition": "Apocryphal",
     "plateNumber": "Plate XII",
-    "image": null,
+    "image": "./assets/images/azazel.jpg",
     "rewardJson": "./rewards/azazel.json",
     "rewardPage": "./rewards/azazel.html"
   },
@@ -145,7 +145,7 @@
     "epithet": "Soft-Spoken Prince of Niche Hyperfixations",
     "tradition": "Grimoire",
     "plateNumber": "Plate XV",
-    "image": null,
+    "image": "./assets/images/stolas.jpg",
     "rewardJson": "./rewards/stolas.json",
     "rewardPage": "./rewards/stolas.html"
   },
@@ -158,5 +158,105 @@
     "image": null,
     "rewardJson": "./rewards/abaddon.json",
     "rewardPage": "./rewards/abaddon.html"
+  },
+  {
+    "id": "lucifer",
+    "name": "Lucifer",
+    "epithet": "Morningstar of Charisma & Piano-Bar Therapy",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XVII",
+    "image": "./assets/images/lucifer.jpg",
+    "rewardJson": "./rewards/lucifer.json",
+    "rewardPage": "./rewards/lucifer.html"
+  },
+  {
+    "id": "crowley",
+    "name": "Crowley",
+    "epithet": "Snarky Deal-Maker & Secret Softie",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XVIII",
+    "image": "./assets/images/crowley.jpg",
+    "rewardJson": "./rewards/crowley.json",
+    "rewardPage": "./rewards/crowley.html"
+  },
+  {
+    "id": "mazikeen",
+    "name": "Mazikeen",
+    "epithet": "Fierce Lieutenant of Zero Sugar-Coating",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XIX",
+    "image": null,
+    "rewardJson": "./rewards/mazikeen.json",
+    "rewardPage": "./rewards/mazikeen.html"
+  },
+  {
+    "id": "pazuzu",
+    "name": "Pazuzu",
+    "epithet": "Winged Wind King & Chaotic Protector",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XX",
+    "image": null,
+    "rewardJson": "./rewards/pazuzu.json",
+    "rewardPage": "./rewards/pazuzu.html"
+  },
+  {
+    "id": "baphomet",
+    "name": "Baphomet",
+    "epithet": "Balanced Contrarian & Devil’s Advocate",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XXI",
+    "image": null,
+    "rewardJson": "./rewards/baphomet.json",
+    "rewardPage": "./rewards/baphomet.html"
+  },
+  {
+    "id": "chernabog",
+    "name": "Chernabog",
+    "epithet": "Conductor of Dramatic Midnight Playlists",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XXII",
+    "image": null,
+    "rewardJson": "./rewards/chernabog.json",
+    "rewardPage": "./rewards/chernabog.html"
+  },
+  {
+    "id": "krampus",
+    "name": "Krampus",
+    "epithet": "Seasonal Auditor of Unkept Promises",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XXIII",
+    "image": null,
+    "rewardJson": "./rewards/krampus.json",
+    "rewardPage": "./rewards/krampus.html"
+  },
+  {
+    "id": "samael",
+    "name": "Samael",
+    "epithet": "Silver-Tongued Prosecutor & Plot-Twist Specialist",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XXIV",
+    "image": null,
+    "rewardJson": "./rewards/samael.json",
+    "rewardPage": "./rewards/samael.html"
+  },
+  {
+    "id": "alastor",
+    "name": "Alastor",
+    "epithet": "Vintage Showman & Polite Menace",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XXV",
+    "image": null,
+    "rewardJson": "./rewards/alastor.json",
+    "rewardPage": "./rewards/alastor.html"
+  },
+  {
+    "id": "mara",
+    "name": "Mara",
+    "epithet": "Architect of Daydreams & Suspicious Distractions",
+    "tradition": "Pop Culture",
+    "plateNumber": "Plate XXVI",
+    "image": null,
+    "rewardJson": "./rewards/mara.json",
+    "rewardPage": "./rewards/mara.html"
   }
 ]

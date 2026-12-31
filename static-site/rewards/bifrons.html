@@ -33,14 +33,30 @@
   <div class="reward-hero">
     <div>
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/bifrons.jpg and update rewards/bifrons.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #2b3945 0%, #161e26 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#dcc18288;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#dcc182;text-transform:uppercase;">Plate XIV</span>
-      <div class="medallion-initial" style="border-color:#dcc182;color:#dcc182;">B</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Bifrons</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#dcc182;margin-top:4px;">Grimoire</div>
-    </div>
+  <!-- Drop a custom illustration at assets/images/bifrons.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #2b3945 0%, #161e26 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Bifrons combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#dcc182" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#dcc182" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#dcc182" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XIV</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#dcc182" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#dcc182" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#dcc182" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#b8863c" fill-opacity="0.62" stroke="#dcc182" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#b8863c" fill-opacity="0.62" stroke="#dcc182" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#161e26" stroke="#dcc182" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#dcc182" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#dcc182" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#dcc182" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#dcc182" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#b8863c" fill-opacity="0.72" stroke="#dcc182" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#dcc182" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">B</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#dcc182" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Bifrons</text>
+      <text x="150" y="352" text-anchor="middle" fill="#dcc182" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Grimoire</text>
+    </svg>
   </div>
 </div>
       <p class="font-serif" style="font-style:italic;font-size:0.78rem;color:var(--ink-soft);margin-top:10px;">
@@ -48,7 +64,7 @@
       </p>
       <div class="actions-row" style="margin-top:16px;">
         <button id="copy-share-btn" type="button" class="btn btn-primary" data-share="I got Bifrons — Architect of 2 A.M. Furniture Rearranging. Yes, the sofa looks much better three inches north.">Copy share text</button>
-        <a class="btn btn-secondary" href="../compendium.html">All 16 demons</a>
+        <a class="btn btn-secondary" href="../compendium.html">All 26 demons</a>
       </div>
     </div>
 

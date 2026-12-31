@@ -1,0 +1,41 @@
+{
+  "id": "alastor",
+  "plateNumber": "Plate XXV",
+  "folioRef": "Cat. 025 · Classical Myth & Vintage Radio Lore",
+  "name": "Alastor",
+  "epithet": "Vintage Showman & Polite Menace",
+  "tradition": "Pop Culture",
+  "sourceText": "Ancient Greek Tragedy, Shelley & Modern Musical Animation",
+  "summary": "Immaculate manners, dazzling smile, vintage charm, and a faint static hum that tells everyone around you not to confuse politeness with harmlessness.",
+  "psychologyEssay": "Starting as an ancient Greek spirit of poetic payback and reborn in modern pop culture as a grinning 1930s radio host who refuses to drop his broadcast voice, Alastor embodies theatrical poise paired with ruthless composure. You adore classic craftsmanship, despise sloppy modern laziness, and believe a cheerful smile is the strongest armor ever invented.",
+  "canonQuirk": "The Greek word \"alastor\" literally refers to someone whose clever memory never lets a debt go forgotten—making him the spiritual cousin of vintage jazz radio and sharp stationery.",
+  "modernHabitat": "Mid-century lounges, vinyl record shops, and hosting game nights with suspiciously polished rules.",
+  "tellTaleSign": "Never stops grinning politely even while delivering a hilariously devastating roast.",
+  "darkTriadRead": {
+    "charmStrategy": "Old-world showmanship that commands attention without ever shouting.",
+    "pettySuperpower": "Roasting someone so articulately that they laugh before realizing they lost.",
+    "selfSabotage": "Refusing to let a single person see you break character for even thirty seconds."
+  },
+  "bestAllyId": "paimon",
+  "archRivalId": "crowley",
+  "shareLine": "I got Alastor — Vintage Showman & Polite Menace. Stay tuned—this smile is fully operational.",
+  "quote": "You are never fully dressed without a smile and a subtle element of suspense.",
+  "image": null,
+  "illustrationSlot": "assets/images/alastor.jpg",
+  "palette": {
+    "bg": "#4d191e",
+    "bgSecondary": "#260b0e",
+    "accent": "#b8762c",
+    "gold": "#e6c27a",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 92,
+    "machiavellianism": 84,
+    "spite": 82,
+    "indolence": 28,
+    "pedantry": 66,
+    "appetite": 68
+  },
+  "rewardPage": "./rewards/alastor.html"
+}

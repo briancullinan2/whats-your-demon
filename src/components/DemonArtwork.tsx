@@ -9,245 +9,377 @@ interface DemonArtworkProps {
   priority?: boolean;
 }
 
-function HeraldicEmblem({ kind, gold, accent }: { kind: MedallionKind; gold: string; accent: string }) {
-  const stroke = gold;
-  const fillSoft = 'rgba(246, 241, 231, 0.08)';
+/**
+ * Combines an anthropomorphized crowned/horned/winged silhouette with
+ * classical gilded symbology for every demon without a raster oil painting.
+ */
+function SymbolicCharacterEmblem({
+  kind,
+  gold,
+  accent,
+  bg,
+}: {
+  kind: MedallionKind;
+  gold: string;
+  accent: string;
+  bg: string;
+}) {
+  const veil = 'rgba(246, 241, 231, 0.10)';
+
+  const renderAnthropomorphBust = (opts: {
+    horns?: 'ram' | 'crown' | 'curved' | 'ears' | 'halo' | 'antlers' | 'none';
+    wings?: boolean;
+    eyes?: 'serene' | 'glow' | 'glasses' | 'multiple' | 'wink';
+  }) => {
+    const { horns = 'curved', wings = false, eyes = 'serene' } = opts;
+    return (
+      <g>
+        {wings && (
+          <g>
+            <path
+              d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z"
+              fill={accent}
+              fillOpacity="0.65"
+              stroke={gold}
+              strokeWidth="1.4"
+            />
+            <path
+              d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z"
+              fill={accent}
+              fillOpacity="0.65"
+              stroke={gold}
+              strokeWidth="1.4"
+            />
+          </g>
+        )}
+
+        {/* Cloaked shoulders */}
+        <path
+          d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z"
+          fill={bg}
+          stroke={gold}
+          strokeWidth="1.8"
+        />
+        <path
+          d="M124 208 L150 236 L176 208"
+          fill="none"
+          stroke={gold}
+          strokeWidth="1.4"
+          strokeOpacity="0.85"
+        />
+
+        {/* Horns / Headgear */}
+        {horns === 'ram' && (
+          <g fill="none" stroke={gold} strokeWidth="5" strokeLinecap="round">
+            <path d="M132 146 C108 112, 84 134, 100 164 C110 176, 122 170, 120 158" />
+            <path d="M168 146 C192 112, 216 134, 200 164 C190 176, 178 170, 180 158" />
+          </g>
+        )}
+        {horns === 'curved' && (
+          <g fill={gold} fillOpacity="0.9">
+            <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" />
+            <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" />
+          </g>
+        )}
+        {horns === 'antlers' && (
+          <g fill="none" stroke={gold} strokeWidth="3.2" strokeLinecap="round">
+            <path d="M136 144 C122 118, 108 106, 98 104 M120 120 L114 104 M128 128 L134 108" />
+            <path d="M164 144 C178 118, 192 106, 202 104 M180 120 L186 104 M172 128 L166 108" />
+          </g>
+        )}
+        {horns === 'crown' && (
+          <path
+            d="M126 142 L130 116 L142 130 L150 110 L158 130 L170 116 L174 142 Z"
+            fill={gold}
+            stroke="#f6f1e7"
+            strokeWidth="0.9"
+          />
+        )}
+        {horns === 'ears' && (
+          <g fill={gold} fillOpacity="0.88">
+            <polygon points="126,148 118,112 142,138" />
+            <polygon points="174,148 182,112 158,138" />
+          </g>
+        )}
+        {horns === 'halo' && (
+          <g>
+            <circle cx="150" cy="146" r="46" fill="none" stroke={gold} strokeWidth="1.5" strokeDasharray="4 4" />
+            <circle cx="150" cy="146" r="38" fill="none" stroke={gold} strokeWidth="1" strokeOpacity="0.65" />
+          </g>
+        )}
+
+        {/* Sculptural Head / Visage */}
+        <ellipse
+          cx="150"
+          cy="164"
+          rx="26"
+          ry="32"
+          fill="#f6f1e7"
+          fillOpacity="0.16"
+          stroke={gold}
+          strokeWidth="1.8"
+        />
+
+        {/* Eyes */}
+        {eyes === 'serene' && (
+          <g fill={gold}>
+            <ellipse cx="140" cy="160" rx="4" ry="2.2" />
+            <ellipse cx="160" cy="160" rx="4" ry="2.2" />
+          </g>
+        )}
+        {eyes === 'glow' && (
+          <g>
+            <ellipse cx="140" cy="160" rx="5" ry="2.6" fill="#fbe29f" />
+            <ellipse cx="160" cy="160" rx="5" ry="2.6" fill="#fbe29f" />
+          </g>
+        )}
+        {eyes === 'glasses' && (
+          <g fill="none" stroke={gold} strokeWidth="1.6">
+            <circle cx="140" cy="160" r="6" fill="#141414" fillOpacity="0.7" />
+            <circle cx="160" cy="160" r="6" fill="#141414" fillOpacity="0.7" />
+            <line x1="146" y1="160" x2="154" y2="160" />
+          </g>
+        )}
+        {eyes === 'multiple' && (
+          <g fill="#fbe29f">
+            <circle cx="140" cy="158" r="2.6" />
+            <circle cx="160" cy="158" r="2.6" />
+            <circle cx="150" cy="148" r="2.8" />
+            <circle cx="132" cy="168" r="2" />
+            <circle cx="168" cy="168" r="2" />
+          </g>
+        )}
+        {eyes === 'wink' && (
+          <g stroke={gold} strokeWidth="1.8" fill="none">
+            <circle cx="140" cy="160" r="2.5" fill={gold} />
+            <path d="M155 160 Q160 156 165 160" strokeLinecap="round" />
+          </g>
+        )}
+
+        {/* Knowing subtle smile */}
+        <path
+          d="M142 178 Q150 183 158 177"
+          fill="none"
+          stroke={gold}
+          strokeWidth="1.4"
+          strokeLinecap="round"
+        />
+      </g>
+    );
+  };
+
+  // Outer celestial/orbital symbology shared across all plates
+  const orbitRing = (
+    <g opacity="0.55">
+      <circle cx="150" cy="176" r="82" fill="none" stroke={gold} strokeWidth="1" strokeDasharray="3 6" />
+      <circle cx="150" cy="176" r="72" fill={veil} stroke={gold} strokeWidth="1" />
+    </g>
+  );
 
   switch (kind) {
-    case 'buer':
-      // Five-spoked lion-wheel emblem
-      return (
-        <g>
-          <circle cx="150" cy="180" r="64" fill={fillSoft} stroke={stroke} strokeWidth="2" />
-          {[0, 72, 144, 216, 288].map((angle) => (
-            <g key={angle} transform={`rotate(${angle} 150 180)`}>
-              <path
-                d="M150 116 C164 134, 174 152, 150 180 C138 158, 134 136, 150 116 Z"
-                fill={accent}
-                fillOpacity="0.6"
-                stroke={stroke}
-                strokeWidth="1.5"
-              />
-              <circle cx="150" cy="108" r="5" fill={stroke} />
-            </g>
-          ))}
-          <circle cx="150" cy="180" r="26" fill={stroke} fillOpacity="0.92" />
-          <path
-            d="M138 175 Q150 165 162 175 M141 187 Q150 194 159 187"
-            fill="none"
-            stroke="#182b23"
-            strokeWidth="2.2"
-            strokeLinecap="round"
-          />
-          <circle cx="143" cy="176" r="2.2" fill="#182b23" />
-          <circle cx="157" cy="176" r="2.2" fill="#182b23" />
-        </g>
-      );
-
     case 'paimon':
-      // Crowned solar crest & brass horns
       return (
         <g>
+          {orbitRing}
           {[...Array(12)].map((_, i) => (
             <line
               key={i}
               x1="150"
-              y1="100"
+              y1="82"
               x2="150"
-              y2="124"
-              stroke={stroke}
-              strokeWidth="2"
-              transform={`rotate(${i * 30} 150 180)`}
-              strokeOpacity="0.7"
+              y2="98"
+              stroke={gold}
+              strokeWidth="1.6"
+              transform={`rotate(${i * 30} 150 176)`}
             />
           ))}
-          <path
-            d="M104 166 L118 128 L138 152 L150 118 L162 152 L182 128 L196 166 Z"
-            fill={stroke}
-            fillOpacity="0.92"
-            stroke="#f6f1e7"
-            strokeWidth="1"
-          />
-          <path
-            d="M98 206 C116 196, 134 198, 150 218 C166 198, 184 196, 202 206 L190 232 C170 222, 130 222, 110 232 Z"
-            fill={accent}
-            stroke={stroke}
-            strokeWidth="2"
-          />
-          <circle cx="150" cy="180" r="14" fill="none" stroke={stroke} strokeWidth="2.5" />
-          <circle cx="150" cy="180" r="5" fill={stroke} />
+          {renderAnthropomorphBust({ horns: 'crown', eyes: 'serene' })}
+          {/* Brass horn emblems flanking */}
+          <path d="M76 232 L108 214 L108 228 Z" fill={gold} fillOpacity="0.85" />
+          <path d="M224 232 L192 214 L192 228 Z" fill={gold} fillOpacity="0.85" />
         </g>
       );
 
     case 'belial':
-      // Diplomatic scales & twin olive-blade crest
       return (
         <g>
-          <line x1="150" y1="112" x2="150" y2="242" stroke={stroke} strokeWidth="2.4" />
-          <path d="M100 146 L200 146" stroke={stroke} strokeWidth="2.4" strokeLinecap="round" />
-          <path d="M110 146 L96 186 L124 186 Z" fill={fillSoft} stroke={stroke} strokeWidth="1.5" />
-          <path d="M190 146 L176 186 L204 186 Z" fill={fillSoft} stroke={stroke} strokeWidth="1.5" />
-          <path d="M90 186 Q110 202 130 186 Z" fill={stroke} fillOpacity="0.88" />
-          <path d="M170 186 Q190 202 210 186 Z" fill={stroke} fillOpacity="0.88" />
-          <polygon points="150,118 160,132 150,144 140,132" fill={accent} stroke={stroke} strokeWidth="1.5" />
-          <path d="M126 242 L174 242" stroke={stroke} strokeWidth="3" strokeLinecap="round" />
-          <path d="M118 228 Q150 206 182 228" fill="none" stroke={stroke} strokeWidth="1.5" strokeOpacity="0.7" />
-        </g>
-      );
-
-    case 'leviathan':
-      // Coiled ancient sea serpent & deep tidal rings
-      return (
-        <g>
-          <circle cx="150" cy="180" r="68" fill="none" stroke={accent} strokeWidth="2" strokeOpacity="0.6" />
-          <path
-            d="M150 116 C198 116, 214 164, 186 202 C164 232, 122 232, 106 200 C92 172, 108 140, 140 138 C166 136, 178 160, 166 182 C156 198, 134 196, 128 180"
-            fill="none"
-            stroke={stroke}
-            strokeWidth="7"
-            strokeLinecap="round"
-          />
-          <path
-            d="M150 116 C198 116, 214 164, 186 202 C164 232, 122 232, 106 200 C92 172, 108 140, 140 138 C166 136, 178 160, 166 182"
-            fill="none"
-            stroke={accent}
-            strokeWidth="2.5"
-            strokeDasharray="4 7"
-            strokeLinecap="round"
-          />
-          <path d="M142 108 L150 96 L158 108" fill="none" stroke={stroke} strokeWidth="2.5" strokeLinecap="round" />
-          <circle cx="128" cy="176" r="6" fill={stroke} />
-          <path d="M98 242 Q124 232 150 242 T202 242" fill="none" stroke={accent} strokeWidth="2.2" />
+          {orbitRing}
+          {renderAnthropomorphBust({ horns: 'curved', eyes: 'wink' })}
+          {/* Diplomatic balance scales orbiting shoulders */}
+          <line x1="72" y1="154" x2="228" y2="154" stroke={gold} strokeWidth="1.4" strokeOpacity="0.7" />
+          <path d="M68 188 L82 188 L75 170 Z" fill={gold} />
+          <path d="M218 188 L232 188 L225 170 Z" fill={gold} />
+          <circle cx="75" cy="196" r="8" fill={accent} stroke={gold} strokeWidth="1.2" />
+          <circle cx="225" cy="196" r="8" fill={accent} stroke={gold} strokeWidth="1.2" />
         </g>
       );
 
     case 'astaroth':
-      // Celestial astrolabe, hourglass & serpent ring
       return (
         <g>
-          <circle cx="150" cy="180" r="66" fill={fillSoft} stroke={stroke} strokeWidth="2" />
-          <ellipse cx="150" cy="180" rx="66" ry="26" fill="none" stroke={stroke} strokeWidth="1.4" transform="rotate(-24 150 180)" />
-          <ellipse cx="150" cy="180" rx="66" ry="26" fill="none" stroke={accent} strokeWidth="1.6" transform="rotate(24 150 180)" />
-          <path d="M126 138 L174 138 L150 178 L174 222 L126 222 L150 178 Z" fill={stroke} fillOpacity="0.86" stroke="#f6f1e7" strokeWidth="1" />
-          <circle cx="150" cy="112" r="6" fill={stroke} />
-          <path d="M112 132 L114 138 L120 140 L114 142 L112 148 L110 142 L104 140 L110 138 Z" fill={stroke} />
-          <path d="M192 214 L194 219 L199 221 L194 223 L192 228 L190 223 L185 221 L190 219 Z" fill={stroke} />
-        </g>
-      );
-
-    case 'azazel':
-      // Gilded sweeping ram horns & beveled looking glass
-      return (
-        <g>
-          <path
-            d="M150 162 C122 108, 78 134, 96 178 C108 202, 134 190, 128 170"
-            fill="none"
-            stroke={stroke}
-            strokeWidth="7"
-            strokeLinecap="round"
-          />
-          <path
-            d="M150 162 C178 108, 222 134, 204 178 C192 202, 166 190, 172 170"
-            fill="none"
-            stroke={stroke}
-            strokeWidth="7"
-            strokeLinecap="round"
-          />
-          <ellipse cx="150" cy="184" rx="28" ry="38" fill={accent} fillOpacity="0.72" stroke={stroke} strokeWidth="3" />
-          <line x1="138" y1="166" x2="158" y2="200" stroke="#f6f1e7" strokeWidth="1.5" strokeOpacity="0.45" />
-          <path d="M150 222 L150 250 M138 242 L162 242" stroke={stroke} strokeWidth="3" strokeLinecap="round" />
+          {orbitRing}
+          <ellipse cx="150" cy="176" rx="88" ry="26" fill="none" stroke={gold} strokeWidth="1.2" transform="rotate(-22 150 176)" />
+          <ellipse cx="150" cy="176" rx="88" ry="26" fill="none" stroke={accent} strokeWidth="1.4" transform="rotate(22 150 176)" />
+          {renderAnthropomorphBust({ horns: 'crown', eyes: 'multiple' })}
+          {/* Hourglass medallion */}
+          <path d="M140 218 L160 218 L150 232 L160 246 L140 246 L150 232 Z" fill={gold} />
         </g>
       );
 
     case 'mephistopheles':
-      // Crimson wax seal, parchment scroll & quill
       return (
         <g>
-          <rect x="108" y="122" width="84" height="114" rx="3" fill="#f6f1e7" fillOpacity="0.12" stroke={stroke} strokeWidth="2" />
-          <line x1="122" y1="146" x2="178" y2="146" stroke={stroke} strokeWidth="1.6" strokeOpacity="0.75" />
-          <line x1="122" y1="162" x2="170" y2="162" stroke={stroke} strokeWidth="1.6" strokeOpacity="0.75" />
-          <line x1="122" y1="178" x2="176" y2="178" stroke={stroke} strokeWidth="1.6" strokeOpacity="0.75" />
-          <circle cx="150" cy="216" r="22" fill={accent} stroke={stroke} strokeWidth="2" />
-          <path d="M142 216 L150 206 L158 216 L150 226 Z" fill={stroke} />
-          <path
-            d="M198 112 C180 132, 166 156, 152 194 C168 176, 194 150, 206 118 Z"
-            fill={stroke}
-            fillOpacity="0.9"
-          />
-          <line x1="200" y1="114" x2="146" y2="198" stroke="#1c1b19" strokeWidth="1.5" />
+          {orbitRing}
+          {renderAnthropomorphBust({ horns: 'curved', eyes: 'wink' })}
+          {/* Wax seal & quill */}
+          <circle cx="150" cy="236" r="14" fill={accent} stroke={gold} strokeWidth="1.8" />
+          <path d="M196 120 C180 144, 174 168, 168 198 C182 182, 198 156, 206 126 Z" fill={gold} />
+          <line x1="88" y1="224" x2="120" y2="224" stroke={gold} strokeWidth="1.4" />
+          <line x1="88" y1="234" x2="116" y2="234" stroke={gold} strokeWidth="1.4" />
         </g>
       );
 
     case 'bifrons':
-      // Twin nocturnal lanterns & architect compass
       return (
         <g>
-          <path d="M150 112 L116 238 M150 112 L184 238" stroke={stroke} strokeWidth="3.2" strokeLinecap="round" />
-          <path d="M124 196 Q150 212 176 196" fill="none" stroke={stroke} strokeWidth="2" />
-          <circle cx="150" cy="112" r="10" fill={accent} stroke={stroke} strokeWidth="2" />
-          {/* Left lantern */}
-          <rect x="92" y="152" width="22" height="30" rx="2" fill={stroke} fillOpacity="0.88" />
-          <path d="M90 152 L103 140 L116 152 Z" fill={stroke} />
-          {/* Right lantern */}
-          <rect x="186" y="152" width="22" height="30" rx="2" fill={stroke} fillOpacity="0.88" />
-          <path d="M184 152 L197 140 L210 152 Z" fill={stroke} />
-          <circle cx="103" cy="167" r="5" fill={accent} />
-          <circle cx="197" cy="167" r="5" fill={accent} />
-        </g>
-      );
-
-    case 'stolas':
-      // Crowned owl & starfield constellation
-      return (
-        <g>
-          <path d="M128 134 L136 114 L150 128 L164 114 L172 134 Z" fill={stroke} />
-          <ellipse cx="150" cy="188" rx="40" ry="52" fill={fillSoft} stroke={stroke} strokeWidth="2.4" />
-          <circle cx="150" cy="156" r="24" fill={accent} fillOpacity="0.45" stroke={stroke} strokeWidth="2" />
-          <circle cx="140" cy="154" r="7" fill={stroke} />
-          <circle cx="160" cy="154" r="7" fill={stroke} />
-          <circle cx="140" cy="154" r="2.6" fill="#14202c" />
-          <circle cx="160" cy="154" r="2.6" fill="#14202c" />
-          <polygon points="150,160 145,169 155,169" fill={stroke} />
-          <path d="M118 190 Q150 220 182 190" fill="none" stroke={stroke} strokeWidth="1.6" strokeOpacity="0.7" />
-          <path d="M132 208 Q150 228 168 208" fill="none" stroke={stroke} strokeWidth="1.4" strokeOpacity="0.6" />
-          <path d="M104 128 L106 134 L112 136 L106 138 L104 144 L102 138 L96 136 L102 134 Z" fill={stroke} />
-          <path d="M196 122 L198 127 L203 129 L198 131 L196 136 L194 131 L189 129 L194 127 Z" fill={stroke} />
+          {orbitRing}
+          {renderAnthropomorphBust({ horns: 'halo', eyes: 'serene' })}
+          {/* Twin nocturnal lanterns & compass arms */}
+          <rect x="78" y="168" width="18" height="26" rx="2" fill={gold} fillOpacity="0.9" />
+          <circle cx="87" cy="181" r="4" fill={accent} />
+          <rect x="204" y="168" width="18" height="26" rx="2" fill={gold} fillOpacity="0.9" />
+          <circle cx="213" cy="181" r="4" fill={accent} />
+          <path d="M150 88 L112 246 M150 88 L188 246" fill="none" stroke={gold} strokeWidth="1" strokeOpacity="0.45" />
         </g>
       );
 
     case 'abaddon':
-      // Eclipsed solar ring & abyssal key
       return (
         <g>
-          <circle cx="150" cy="158" r="46" fill={accent} fillOpacity="0.75" stroke={stroke} strokeWidth="2.4" />
-          <circle cx="164" cy="150" r="36" fill="#210e0c" stroke={stroke} strokeWidth="1.5" />
-          <path
-            d="M150 204 L150 256 M150 236 L168 236 M150 248 L164 248"
-            stroke={stroke}
-            strokeWidth="4.5"
-            strokeLinecap="round"
-          />
-          <circle cx="150" cy="158" r="62" fill="none" stroke={stroke} strokeWidth="1" strokeDasharray="3 8" />
+          {/* Eclipsed sun behind winged figure */}
+          <circle cx="150" cy="146" r="56" fill={accent} fillOpacity="0.7" stroke={gold} strokeWidth="2" />
+          <circle cx="164" cy="138" r="42" fill={bg} stroke={gold} strokeWidth="1.2" />
+          {renderAnthropomorphBust({ horns: 'halo', wings: true, eyes: 'glow' })}
+          <path d="M150 218 L150 258 M150 242 L166 242 M150 252 L162 252" stroke={gold} strokeWidth="3.2" strokeLinecap="round" />
+        </g>
+      );
+
+    case 'mazikeen':
+      return (
+        <g>
+          {orbitRing}
+          {renderAnthropomorphBust({ horns: 'curved', eyes: 'glow' })}
+          {/* Crossed twin crescent blades */}
+          <path d="M84 126 L124 238" stroke={gold} strokeWidth="3" strokeLinecap="round" />
+          <path d="M216 126 L176 238" stroke={gold} strokeWidth="3" strokeLinecap="round" />
+          <circle cx="150" cy="236" r="8" fill={accent} stroke={gold} strokeWidth="1.5" />
+        </g>
+      );
+
+    case 'pazuzu':
+      return (
+        <g>
+          {orbitRing}
+          {renderAnthropomorphBust({ horns: 'curved', wings: true, eyes: 'glow' })}
+          {/* Swirling desert wind rings */}
+          <path d="M74 224 Q112 208 150 224 T226 224" fill="none" stroke={gold} strokeWidth="1.6" />
+          <path d="M82 242 Q116 230 150 242 T218 242" fill="none" stroke={accent} strokeWidth="1.6" />
+        </g>
+      );
+
+    case 'baphomet':
+      return (
+        <g>
+          {orbitRing}
+          {/* Iconic crown torch between horns */}
+          <circle cx="150" cy="96" r="9" fill="#fbe29f" stroke={gold} strokeWidth="1.5" />
+          <path d="M144 106 L156 106 L150 130 Z" fill={gold} />
+          {renderAnthropomorphBust({ horns: 'ram', wings: true, eyes: 'serene' })}
+          {/* Inverted & upright equilibrium triangle */}
+          <polygon points="150,214 166,244 134,244" fill="none" stroke={gold} strokeWidth="1.6" />
+          <circle cx="94" cy="126" r="6" fill="none" stroke={gold} strokeWidth="1.4" />
+          <circle cx="206" cy="126" r="6" fill={gold} />
+        </g>
+      );
+
+    case 'chernabog':
+      return (
+        <g>
+          <circle cx="150" cy="152" r="68" fill={accent} fillOpacity="0.35" stroke={gold} strokeWidth="1.2" />
+          {renderAnthropomorphBust({ horns: 'curved', wings: true, eyes: 'glow' })}
+          {/* Conductor crescent & mountain peak */}
+          <path d="M86 266 L122 222 L150 244 L178 222 L214 266 Z" fill={bg} stroke={gold} strokeWidth="1.5" />
+        </g>
+      );
+
+    case 'krampus':
+      return (
+        <g>
+          {orbitRing}
+          {renderAnthropomorphBust({ horns: 'antlers', eyes: 'glow' })}
+          {/* Antique ledger bell & holly berry sigil */}
+          <circle cx="150" cy="232" r="11" fill={gold} />
+          <circle cx="150" cy="245" r="3" fill={bg} />
+          <circle cx="102" cy="212" r="5" fill={accent} />
+          <circle cx="198" cy="212" r="5" fill={accent} />
+        </g>
+      );
+
+    case 'samael':
+      return (
+        <g>
+          {orbitRing}
+          {renderAnthropomorphBust({ horns: 'halo', wings: true, eyes: 'serene' })}
+          {/* Prosecutor's feathered scale & crimson quill */}
+          <path d="M150 212 L150 256 M126 226 L174 226" stroke={gold} strokeWidth="2.2" strokeLinecap="round" />
+          <circle cx="126" cy="234" r="6" fill={accent} stroke={gold} strokeWidth="1.2" />
+          <circle cx="174" cy="234" r="6" fill={gold} />
+        </g>
+      );
+
+    case 'alastor':
+      return (
+        <g>
+          {orbitRing}
+          {renderAnthropomorphBust({ horns: 'ears', eyes: 'wink' })}
+          {/* Vintage radio dial rings & broadcast waves */}
+          <path d="M82 148 Q72 174 82 200 M218 148 Q228 174 218 200" fill="none" stroke={gold} strokeWidth="2" strokeLinecap="round" />
+          <path d="M68 136 Q56 174 68 212 M232 136 Q244 174 232 212" fill="none" stroke={accent} strokeWidth="1.6" strokeLinecap="round" />
+          <circle cx="150" cy="236" r="10" fill={accent} stroke={gold} strokeWidth="1.6" />
+          <line x1="150" y1="224" x2="150" y2="256" stroke={gold} strokeWidth="2" />
+        </g>
+      );
+
+    case 'mara':
+      return (
+        <g>
+          {orbitRing}
+          {/* Blooming lotus-illusion halo */}
+          {[-45, -22, 0, 22, 45].map((deg) => (
+            <ellipse
+              key={deg}
+              cx="150"
+              cy="98"
+              rx="10"
+              ry="24"
+              fill={accent}
+              fillOpacity="0.65"
+              stroke={gold}
+              strokeWidth="1.1"
+              transform={`rotate(${deg} 150 176)`}
+            />
+          ))}
+          {renderAnthropomorphBust({ horns: 'crown', eyes: 'wink' })}
+          <circle cx="150" cy="236" r="12" fill="none" stroke={gold} strokeWidth="1.8" />
+          <circle cx="150" cy="236" r="4" fill={gold} />
         </g>
       );
 
     default:
-      // Fallback monogrammed medallion (also covers the 6 painted demons if an image ever fails)
       return (
         <g>
-          <circle cx="150" cy="180" r="62" fill={fillSoft} stroke={stroke} strokeWidth="2" />
-          <circle cx="150" cy="180" r="50" fill="none" stroke={accent} strokeWidth="1.5" />
-          <text
-            x="150"
-            y="198"
-            textAnchor="middle"
-            fill={stroke}
-            fontFamily="Cormorant Garamond, Georgia, serif"
-            fontSize="62"
-            fontWeight="600"
-          >
-            {kind.charAt(0).toUpperCase()}
-          </text>
+          {orbitRing}
+          {renderAnthropomorphBust({ horns: 'curved', wings: true, eyes: 'serene' })}
         </g>
       );
   }
@@ -280,47 +412,44 @@ export function DemonArtwork({
           className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
         />
       ) : (
-        <div className="relative h-full w-full flex flex-col items-center justify-center p-4">
-          {/* Subtle radial illumination behind emblem */}
+        <div className="relative flex h-full w-full flex-col items-center justify-center p-3">
           <div
-            className="absolute inset-0 pointer-events-none"
+            className="pointer-events-none absolute inset-0"
             style={{
-              background: `radial-gradient(circle at 50% 42%, ${demon.palette.accent}55 0%, transparent 66%)`,
+              background: `radial-gradient(circle at 50% 42%, ${demon.palette.accent}60 0%, transparent 68%)`,
             }}
           />
           <svg
             viewBox="0 0 300 400"
             className="relative h-full w-full"
             role="img"
-            aria-label={`${demon.name} illuminated manuscript plate`}
+            aria-label={`${demon.name} combined character and symbolic illuminated plate`}
           >
-            {/* Outer illuminated manuscript border */}
             <rect
-              x="14"
-              y="14"
-              width="272"
-              height="372"
+              x="12"
+              y="12"
+              width="276"
+              height="376"
               fill="none"
               stroke={demon.palette.gold}
               strokeWidth="1.5"
               strokeOpacity="0.72"
             />
             <rect
-              x="22"
-              y="22"
-              width="256"
-              height="356"
+              x="20"
+              y="20"
+              width="260"
+              height="360"
               fill="none"
               stroke={demon.palette.gold}
               strokeWidth="0.9"
               strokeOpacity="0.45"
             />
-            {/* Corner diamond florets */}
             {[
-              [22, 22],
-              [278, 22],
-              [22, 378],
-              [278, 378],
+              [20, 20],
+              [280, 20],
+              [20, 380],
+              [280, 380],
             ].map(([cx, cy]) => (
               <polygon
                 key={`${cx}-${cy}`}
@@ -329,65 +458,62 @@ export function DemonArtwork({
               />
             ))}
 
-            {/* Plate header */}
             <text
               x="150"
-              y="58"
+              y="52"
               textAnchor="middle"
               fill={demon.palette.gold}
               fontFamily="IBM Plex Mono, monospace"
-              fontSize="11"
-              letterSpacing="3"
+              fontSize="10.5"
+              letterSpacing="2.8"
             >
               {demon.plateNumber.toUpperCase()}
             </text>
 
-            {/* Arch frame behind heraldic emblem */}
             <path
-              d="M72 256 L72 156 Q72 86 150 86 Q228 86 228 156 L228 256 Z"
+              d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z"
               fill="none"
               stroke={demon.palette.gold}
               strokeWidth="1"
               strokeOpacity="0.42"
             />
 
-            <HeraldicEmblem
+            <SymbolicCharacterEmblem
               kind={demon.id}
               gold={demon.palette.gold}
               accent={demon.palette.accent}
+              bg={demon.palette.bgSecondary}
             />
 
-            {/* Hairline divider */}
             <line
-              x1="68"
-              y1="286"
-              x2="232"
-              y2="286"
+              x1="64"
+              y1="292"
+              x2="236"
+              y2="292"
               stroke={demon.palette.gold}
               strokeWidth="1"
               strokeOpacity="0.55"
             />
 
-            {/* Name on folio plate */}
             <text
               x="150"
-              y="324"
+              y="328"
               textAnchor="middle"
               fill={demon.palette.inkOnBg}
               fontFamily="Cormorant Garamond, Georgia, serif"
-              fontSize="32"
+              fontSize="30"
               fontWeight="600"
             >
               {demon.name}
             </text>
             <text
               x="150"
-              y="349"
+              y="352"
               textAnchor="middle"
               fill={demon.palette.gold}
               fontFamily="Cormorant Garamond, Georgia, serif"
               fontStyle="italic"
-              fontSize="14"
+              fontSize="13.5"
             >
               {demon.tradition}
             </text>
@@ -397,7 +523,7 @@ export function DemonArtwork({
 
       {showCaptionPlate && useImage && (
         <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent px-4 pb-3.5 pt-10">
-          <p className="font-mono text-[11px] tracking-[0.14em] text-[#e5cfa0] uppercase">
+          <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#e5cfa0]">
             {demon.plateNumber}
           </p>
           <p className="font-serif text-xl font-semibold leading-tight text-[#fbf8f2]">

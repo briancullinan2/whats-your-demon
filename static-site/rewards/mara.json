@@ -1,0 +1,41 @@
+{
+  "id": "mara",
+  "plateNumber": "Plate XXVI",
+  "folioRef": "Cat. 026 · Eastern Folklore & Classic RPGs",
+  "name": "Mara",
+  "epithet": "Architect of Daydreams & Suspicious Distractions",
+  "tradition": "Pop Culture",
+  "sourceText": "Classic Buddhist Narrative & Iconic Fantasy Games",
+  "summary": "Master of the \"just five more minutes\" detour. Whenever someone is trying to be painfully disciplined, you appear softly with a dazzling daydream, a treat, and a much prettier side quest.",
+  "psychologyEssay": "Known across millennia of storytelling and beloved in modern fantasy games as the weaver of irresistible illusions, Mara represents playful distraction over brute force. You understand human temptation better than anyone: nobody leaves focus because of evil flames—they leave because you casually dangled a fascinating rabbit hole and a warm pastry.",
+  "canonQuirk": "In classic tales, after failing to distract the sage, Mara’s armies shoot arrows that simply turn into falling lotus petals—making him easily the most aesthetically tasteful saboteur in myth.",
+  "modernHabitat": "Cozy reading nooks, endless craft projects, and cheerfully suggesting spontaneous detours.",
+  "tellTaleSign": "Turns a focused twenty-minute errand into a three-hour adventure with iced coffee.",
+  "darkTriadRead": {
+    "charmStrategy": "Soft daydream magic that makes skipping the boring schedule feel like wisdom.",
+    "pettySuperpower": "Derailing an overly rigid agenda with one irresistible \"Hear me out...\" tangent.",
+    "selfSabotage": "Distracting even yourself right in the middle of your own brilliant master plan."
+  },
+  "bestAllyId": "belphegor",
+  "archRivalId": "abaddon",
+  "shareLine": "I got Mara — Architect of Daydreams & Suspicious Distractions. Shall we abandon the to-do list for a scenic detour?",
+  "quote": "Why march straight toward the finish line when the side path has better snacks?",
+  "image": null,
+  "illustrationSlot": "assets/images/mara.jpg",
+  "palette": {
+    "bg": "#382147",
+    "bgSecondary": "#1c0f24",
+    "accent": "#b04870",
+    "gold": "#dfbc74",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 48,
+    "machiavellianism": 72,
+    "spite": 34,
+    "indolence": 90,
+    "pedantry": 38,
+    "appetite": 92
+  },
+  "rewardPage": "./rewards/mara.html"
+}

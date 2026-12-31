@@ -1,0 +1,41 @@
+{
+  "id": "pazuzu",
+  "plateNumber": "Plate XX",
+  "folioRef": "Cat. 020 · Mesopotamian Myth & Cinema",
+  "name": "Pazuzu",
+  "epithet": "Winged Wind King & Chaotic Protector",
+  "tradition": "Pop Culture",
+  "sourceText": "Assyro-Babylonian Bronze Amulets & Classic Horror Cinema",
+  "summary": "Looks intimidating on the outside, gets blamed for every gust of bad weather—yet historically people literally wore his amulet to scare *worse* monsters away from the nursery.",
+  "psychologyEssay": "Cinema cast Pazuzu as pure desert terror, yet ancient Babylonians invited him home as a fierce bouncer against rival plagues and bad luck. That duality fits you perfectly: you carry big, breezy, unpredictable energy that intimidates timid folks, yet underneath the roaring confidence you are shockingly protective of your people.",
+  "canonQuirk": "Ancient households hung tiny Pazuzu statuettes by doorways because apparently fighting chaos with a slightly cooler, louder brand of chaos worked wonders.",
+  "modernHabitat": "Window-cracked road trips during thunderstorms, lively debates, and loudly defending quieter friends.",
+  "tellTaleSign": "Everyone nervously expects you to cause trouble right before you fix the flat tire and handle the crisis.",
+  "darkTriadRead": {
+    "charmStrategy": "Being just unruly enough that nobody dares push your inner circle around.",
+    "pettySuperpower": "Changing the entire mood of a dull afternoon like a sudden weather front.",
+    "selfSabotage": "Coming in at gale-force intensity when the moment only needed a ceiling fan."
+  },
+  "bestAllyId": "chernabog",
+  "archRivalId": "buer",
+  "shareLine": "I got Pazuzu — Winged Wind King & Chaotic Protector. Yes I look dramatic, yes I am guarding your porch.",
+  "quote": "Sometimes the safest door lock is a slightly intimidating reputation.",
+  "image": null,
+  "illustrationSlot": "assets/images/pazuzu.jpg",
+  "palette": {
+    "bg": "#4a351e",
+    "bgSecondary": "#261a0e",
+    "accent": "#2b6b66",
+    "gold": "#deb667",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 78,
+    "machiavellianism": 46,
+    "spite": 70,
+    "indolence": 28,
+    "pedantry": 30,
+    "appetite": 62
+  },
+  "rewardPage": "./rewards/pazuzu.html"
+}

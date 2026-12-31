@@ -1,0 +1,41 @@
+{
+  "id": "lucifer",
+  "plateNumber": "Plate XVII",
+  "folioRef": "Cat. 017 · Isaiah 14, Paradise Lost & Modern TV",
+  "name": "Lucifer",
+  "epithet": "Morningstar of Charisma & Piano-Bar Therapy",
+  "tradition": "Pop Culture",
+  "sourceText": "Isaiah 14:12, John Milton’s Paradise Lost & Pop-Culture Lore",
+  "summary": "Radiant, endlessly articulate, and convinced every rulebook could use a lively debate. You ask one deceptively simple question—“So what do you actually want?”—and watch the whole room confess.",
+  "psychologyEssay": "From Milton’s tragic poet to the tuxedoed lounge-owner of modern television, Lucifer is less a monster than the ultimate charismatic rebel who cannot stand being micromanaged. You crave autonomy, good tailoring, and honesty that cuts right through polite small talk. You genuinely love making people confront their hidden wishes—mostly because you find self-deception terribly dull.",
+  "canonQuirk": "In the original Latin Vulgate, \"lucifer\" simply meant \"morning star\" (the planet Venus)—so technically his name is just a poetic way of saying he showed up too bright and too early.",
+  "modernHabitat": "Grand pianos, sunlit corner booths, and turning casual coffee chats into sudden emotional breakthroughs.",
+  "tellTaleSign": "Makes eye contact, smiles disarmingly, and immediately gets strangers to spill their entire life story.",
+  "darkTriadRead": {
+    "charmStrategy": "Brutal transparency wrapped in velvet confidence—people trust someone who never hides their ego.",
+    "pettySuperpower": "Finding the exact flaw in an authority figure’s logic and asking about it politely in front of everyone.",
+    "selfSabotage": "Refusing to apologize out of principle even when saying sorry would take four seconds."
+  },
+  "bestAllyId": "mazikeen",
+  "archRivalId": "samael",
+  "shareLine": "I got Lucifer — Morningstar of Charisma & Piano-Bar Therapy. Tell me, what is it you truly desire?",
+  "quote": "Rules are wonderful—they make for such lively opening remarks.",
+  "image": "./assets/images/lucifer.jpg",
+  "illustrationSlot": "assets/images/lucifer.jpg",
+  "palette": {
+    "bg": "#2b2218",
+    "bgSecondary": "#16110c",
+    "accent": "#942b20",
+    "gold": "#e6c26e",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 96,
+    "machiavellianism": 80,
+    "spite": 52,
+    "indolence": 48,
+    "pedantry": 60,
+    "appetite": 88
+  },
+  "rewardPage": "./rewards/lucifer.html"
+}

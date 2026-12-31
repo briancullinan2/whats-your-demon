@@ -1,0 +1,41 @@
+{
+  "id": "krampus",
+  "plateNumber": "Plate XXIII",
+  "folioRef": "Cat. 023 · Alpine Folklore & Holiday Pop Culture",
+  "name": "Krampus",
+  "epithet": "Seasonal Auditor of Unkept Promises",
+  "tradition": "Pop Culture",
+  "sourceText": "Central European Alpine Folklore & Modern Holiday Cinema",
+  "summary": "Cheerfully allergic to performative niceness. While everyone else hands out participation ribbons, you bring the vintage bell, the honest scorecard, and a dry little chuckle.",
+  "psychologyEssay": "Pop culture revived Krampus as the hilarious counterweight to overly saccharine holiday cheer—the Alpine folkloric inspector who remembers who actually behaved all year and who merely started smiling in December. Psychologically, you have an extraordinary radar for last-minute charm offensives and a mischievous fondness for accountability.",
+  "canonQuirk": "Traditional Alpine postcards from the 1900s often portray Krampus playfully delivering tiny birch bundles right beside festive greetings—equal parts mischief and comedy.",
+  "modernHabitat": "Cozy winter cabins, honest year-end reviews, and politely declining forced office Secret Santas.",
+  "tellTaleSign": "Notices instantly when someone suddenly becomes super generous two days before asking a favor.",
+  "darkTriadRead": {
+    "charmStrategy": "Grumpy-funny warmth that feels ten times more genuine than syrup-sweet compliments.",
+    "pettySuperpower": "Keeping exact track of who promised to return your Tupperware in November.",
+    "selfSabotage": "Holding out for a proper apology when letting the small stuff slide would free up your whole weekend."
+  },
+  "bestAllyId": "titivillus",
+  "archRivalId": "beelzebub",
+  "shareLine": "I got Krampus — Seasonal Auditor of Unkept Promises. Your December charm offensive was noticed and declined.",
+  "quote": "I am not cynical. I simply check the whole year’s ledger, not just the final week.",
+  "image": null,
+  "illustrationSlot": "assets/images/krampus.jpg",
+  "palette": {
+    "bg": "#421e1e",
+    "bgSecondary": "#220e0e",
+    "accent": "#23523a",
+    "gold": "#dbb66a",
+    "inkOnBg": "#f6f1e7"
+  },
+  "traits": {
+    "grandiosity": 56,
+    "machiavellianism": 60,
+    "spite": 90,
+    "indolence": 30,
+    "pedantry": 76,
+    "appetite": 48
+  },
+  "rewardPage": "./rewards/krampus.html"
+}

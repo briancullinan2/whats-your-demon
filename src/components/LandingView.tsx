@@ -26,8 +26,8 @@ export function LandingView({
   onInspectDemon,
 }: LandingViewProps) {
   const titivillus = DEMON_BY_ID.titivillus;
-  const lilith = DEMON_BY_ID.lilith;
-  const asmodeus = DEMON_BY_ID.asmodeus;
+  const azazel = DEMON_BY_ID.azazel;
+  const lucifer = DEMON_BY_ID.lucifer;
   const featuredDemons = FEATURED_DEMON_IDS.map((id) => DEMON_BY_ID[id]);
 
   return (
@@ -37,17 +37,17 @@ export function LandingView({
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-6 space-y-7">
             <p className="font-mono text-xs tracking-[0.14em] text-[var(--color-ink-soft)] uppercase">
-              Illustrated Personality Rubric · {DEMONS.length} Canon Figures
+              Illustrated Personality Rubric · {DEMONS.length} Canon &amp; Pop-Culture Figures
             </p>
 
             <h1 className="text-balance font-display text-[clamp(2.6rem,4.6vw,4.15rem)] font-semibold leading-[1.04] tracking-tight text-[var(--color-ink)]">
-              Which biblical demon matches your questionable motives?
+              Which biblical or pop-culture demon matches your motives?
             </h1>
 
             <p className="max-w-xl text-base leading-relaxed text-[var(--color-ink-muted)] sm:text-lg">
-              Forget generic “cunning trickster foxes” and gloomy woodcuts. Answer twelve oddly
-              psychological questions to meet your actual canon counterpart—from Titivillus, patron
-              saint of dropped syllables, to Asmodeus, king of dramatic exits.
+              Forget generic “cunning trickster foxes” and gloomy woodcuts. Answer fourteen everyday
+              questions packed with subtle psychological trickery to meet your match—from Titivillus
+              and cosmic Azazel to Lucifer, Crowley, Buer, and Stolas.
             </p>
 
             <div className="flex flex-wrap items-center gap-5 pt-2">
@@ -65,27 +65,27 @@ export function LandingView({
                 onClick={onBrowseCompendium}
                 className="text-sm font-medium text-[var(--color-ink)] border-b border-[var(--color-rule-strong)] pb-0.5 hover:border-[var(--color-vermilion)] hover:text-[var(--color-vermilion)] transition-colors whitespace-nowrap cursor-pointer"
               >
-                Browse all 16 demons
+                Browse all {DEMONS.length} demons
               </button>
             </div>
           </div>
 
-          {/* Right: Museum Exhibition Triptych featuring Titivillus */}
+          {/* Right: Museum Exhibition Triptych featuring Azazel, Titivillus & Lucifer */}
           <div className="lg:col-span-6">
             <div className="grid grid-cols-12 items-end gap-4">
               <button
                 type="button"
-                onClick={() => onInspectDemon(lilith)}
+                onClick={() => onInspectDemon(azazel)}
                 className="group col-span-4 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-vermilion)]"
-                aria-label="Inspect Lilith"
+                aria-label="Inspect Azazel"
               >
                 <div className="plate-shadow overflow-hidden rounded-sm border border-[var(--color-rule-strong)] bg-[var(--color-vellum-card)] p-1.5">
-                  <DemonArtwork demon={lilith} priority />
+                  <DemonArtwork demon={azazel} priority />
                 </div>
                 <p className="mt-2 font-serif text-base font-medium leading-tight text-[var(--color-ink)]">
-                  Lilith
+                  Azazel
                 </p>
-                <p className="font-mono text-[10px] text-[var(--color-ink-soft)]">Plate V</p>
+                <p className="font-mono text-[10px] text-[var(--color-ink-soft)]">Plate XII</p>
               </button>
 
               <button
@@ -107,17 +107,17 @@ export function LandingView({
 
               <button
                 type="button"
-                onClick={() => onInspectDemon(asmodeus)}
+                onClick={() => onInspectDemon(lucifer)}
                 className="group col-span-3 text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-vermilion)]"
-                aria-label="Inspect Asmodeus"
+                aria-label="Inspect Lucifer"
               >
                 <div className="plate-shadow overflow-hidden rounded-sm border border-[var(--color-rule-strong)] bg-[var(--color-vellum-card)] p-1.5">
-                  <DemonArtwork demon={asmodeus} priority />
+                  <DemonArtwork demon={lucifer} priority />
                 </div>
                 <p className="mt-2 font-serif text-base font-medium leading-tight text-[var(--color-ink)]">
-                  Asmodeus
+                  Lucifer
                 </p>
-                <p className="font-mono text-[10px] text-[var(--color-ink-soft)]">Plate II</p>
+                <p className="font-mono text-[10px] text-[var(--color-ink-soft)]">Plate XVII</p>
               </button>
             </div>
           </div>
@@ -127,11 +127,11 @@ export function LandingView({
         <div className="mt-14 border-y border-[var(--color-rule)] py-4">
           <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-2 text-xs text-[var(--color-ink-muted)]">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-              <span className="font-mono tabular-nums text-[var(--color-ink)]">16 canon figures</span>
+              <span className="font-mono tabular-nums text-[var(--color-ink)]">{DEMONS.length} unique figures</span>
               <span aria-hidden="true">·</span>
-              <span className="font-mono tabular-nums">12 psychological questions</span>
+              <span className="font-mono tabular-nums">14 everyday questions</span>
               <span aria-hidden="true">·</span>
-              <span>Zero generic demon foxes</span>
+              <span>12 painted portraits + 14 symbolic folios</span>
               <span aria-hidden="true">·</span>
               <span>About 3 minutes</span>
             </div>
@@ -149,10 +149,10 @@ export function LandingView({
         <div className="mb-10 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="font-mono text-xs tracking-[0.14em] text-[var(--color-ink-soft)] uppercase">
-              Painted Gallery · Plates I–VI
+              Painted Gallery · {featuredDemons.length} Character &amp; Symbology Plates
             </p>
             <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-4xl">
-              Six headline portraits from the court
+              Twelve illustrated portraits combining character &amp; lore
             </h2>
           </div>
           <button
@@ -160,7 +160,7 @@ export function LandingView({
             onClick={onBrowseCompendium}
             className="self-start text-sm font-medium text-[var(--color-ink-muted)] border-b border-[var(--color-rule-strong)] pb-0.5 hover:border-[var(--color-vermilion)] hover:text-[var(--color-vermilion)] transition-colors sm:self-auto whitespace-nowrap cursor-pointer"
           >
-            View all 16 plates (including 10 illuminated folios)
+            View all {DEMONS.length} plates
           </button>
         </div>
 
@@ -234,7 +234,7 @@ export function LandingView({
                   ·
                 </span>
                 <span className="font-mono text-xs text-[var(--color-ink-soft)]">
-                  Also includes Buer, Paimon, Belial, Leviathan, Stolas, Abaddon & 4 more
+                  Plus Lucifer, Crowley, Mazikeen, Pazuzu, Baphomet, Chernabog, Krampus, Samael, Alastor &amp; Mara
                 </span>
               </div>
             </div>

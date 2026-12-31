@@ -25,12 +25,12 @@
 <section class="container section">
   <div class="section-header">
     <div>
-      <p class="eyebrow">Complete Archive · 16 Separate Reward Pages</p>
+      <p class="eyebrow">Complete Archive · 26 Separate Reward Pages</p>
       <h1>The Illuminated Compendium</h1>
     </div>
   </div>
   <div class="filter-bar" role="tablist" aria-label="Filter demons by tradition">
-    <button type="button" class="filter-btn active" data-filter="All">All</button><button type="button" class="filter-btn" data-filter="Biblical">Biblical</button><button type="button" class="filter-btn" data-filter="Apocryphal">Apocryphal</button><button type="button" class="filter-btn" data-filter="Medieval Lore">Medieval Lore</button><button type="button" class="filter-btn" data-filter="Grimoire">Grimoire</button>
+    <button type="button" class="filter-btn active" data-filter="All">All</button><button type="button" class="filter-btn" data-filter="Biblical">Biblical</button><button type="button" class="filter-btn" data-filter="Apocryphal">Apocryphal</button><button type="button" class="filter-btn" data-filter="Medieval Lore">Medieval Lore</button><button type="button" class="filter-btn" data-filter="Grimoire">Grimoire</button><button type="button" class="filter-btn" data-filter="Pop Culture">Pop Culture</button>
   </div>
   <div class="grid-4" id="compendium-grid">
     <a class="demon-card" href="./rewards/titivillus.html" data-tradition="Medieval Lore">
@@ -83,15 +83,7 @@
     </a>
 <a class="demon-card" href="./rewards/buer.html" data-tradition="Grimoire">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/buer.jpg and update rewards/buer.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #2c4c3e 0%, #182b23 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#e0be7088;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#e0be70;text-transform:uppercase;">Plate VII</span>
-      <div class="medallion-initial" style="border-color:#e0be70;color:#e0be70;">B</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Buer</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#e0be70;margin-top:4px;">Grimoire</div>
-    </div>
-  </div>
+  <img src="./assets/images/buer.jpg" alt="Buer — President of Unsolicited Wellness Advice" />
 </div>
       <div class="meta">Plate VII · Grimoire</div>
       <h3>Buer</h3>
@@ -99,14 +91,30 @@
     </a>
 <a class="demon-card" href="./rewards/paimon.html" data-tradition="Grimoire">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/paimon.jpg and update rewards/paimon.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #6a4018 0%, #3b220b 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#e8c46888;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#e8c468;text-transform:uppercase;">Plate VIII</span>
-      <div class="medallion-initial" style="border-color:#e8c468;color:#e8c468;">P</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Paimon</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#e8c468;margin-top:4px;">Grimoire</div>
-    </div>
+  <!-- Drop a custom illustration at assets/images/paimon.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #6a4018 0%, #3b220b 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Paimon combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#e8c468" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#e8c468" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#e8c468" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE VIII</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#e8c468" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#e8c468" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#e8c468" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#942b20" fill-opacity="0.62" stroke="#e8c468" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#942b20" fill-opacity="0.62" stroke="#e8c468" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#3b220b" stroke="#e8c468" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#e8c468" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#e8c468" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#e8c468" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#e8c468" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#942b20" fill-opacity="0.72" stroke="#e8c468" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#e8c468" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">P</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#e8c468" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Paimon</text>
+      <text x="150" y="352" text-anchor="middle" fill="#e8c468" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Grimoire</text>
+    </svg>
   </div>
 </div>
       <div class="meta">Plate VIII · Grimoire</div>
@@ -115,14 +123,30 @@
     </a>
 <a class="demon-card" href="./rewards/belial.html" data-tradition="Biblical">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/belial.jpg and update rewards/belial.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #2b2438 0%, #171221 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#d8bc7888;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#d8bc78;text-transform:uppercase;">Plate IX</span>
-      <div class="medallion-initial" style="border-color:#d8bc78;color:#d8bc78;">B</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Belial</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#d8bc78;margin-top:4px;">Biblical</div>
-    </div>
+  <!-- Drop a custom illustration at assets/images/belial.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #2b2438 0%, #171221 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Belial combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#d8bc78" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#d8bc78" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#d8bc78" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE IX</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#d8bc78" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#d8bc78" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#d8bc78" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#9c7834" fill-opacity="0.62" stroke="#d8bc78" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#9c7834" fill-opacity="0.62" stroke="#d8bc78" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#171221" stroke="#d8bc78" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#d8bc78" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#d8bc78" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#d8bc78" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#d8bc78" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#9c7834" fill-opacity="0.72" stroke="#d8bc78" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#d8bc78" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">B</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#d8bc78" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Belial</text>
+      <text x="150" y="352" text-anchor="middle" fill="#d8bc78" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Biblical</text>
+    </svg>
   </div>
 </div>
       <div class="meta">Plate IX · Biblical</div>
@@ -131,15 +155,7 @@
     </a>
 <a class="demon-card" href="./rewards/leviathan.html" data-tradition="Biblical">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/leviathan.jpg and update rewards/leviathan.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #133742 0%, #0a1e24 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#c8b07488;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#c8b074;text-transform:uppercase;">Plate X</span>
-      <div class="medallion-initial" style="border-color:#c8b074;color:#c8b074;">L</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Leviathan</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#c8b074;margin-top:4px;">Biblical</div>
-    </div>
-  </div>
+  <img src="./assets/images/leviathan.jpg" alt="Leviathan — Ancient Keeper of Grudges Since 2014" />
 </div>
       <div class="meta">Plate X · Biblical</div>
       <h3>Leviathan</h3>
@@ -147,14 +163,30 @@
     </a>
 <a class="demon-card" href="./rewards/astaroth.html" data-tradition="Grimoire">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/astaroth.jpg and update rewards/astaroth.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #2c2952 0%, #18162e 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#d8ba7688;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#d8ba76;text-transform:uppercase;">Plate XI</span>
-      <div class="medallion-initial" style="border-color:#d8ba76;color:#d8ba76;">A</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Astaroth</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#d8ba76;margin-top:4px;">Grimoire</div>
-    </div>
+  <!-- Drop a custom illustration at assets/images/astaroth.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #2c2952 0%, #18162e 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Astaroth combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#d8ba76" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#d8ba76" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#d8ba76" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XI</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#d8ba76" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#d8ba76" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#d8ba76" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#9c4e6b" fill-opacity="0.62" stroke="#d8ba76" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#9c4e6b" fill-opacity="0.62" stroke="#d8ba76" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#18162e" stroke="#d8ba76" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#d8ba76" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#d8ba76" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#d8ba76" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#d8ba76" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#9c4e6b" fill-opacity="0.72" stroke="#d8ba76" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#d8ba76" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">A</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#d8ba76" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Astaroth</text>
+      <text x="150" y="352" text-anchor="middle" fill="#d8ba76" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Grimoire</text>
+    </svg>
   </div>
 </div>
       <div class="meta">Plate XI · Grimoire</div>
@@ -163,15 +195,7 @@
     </a>
 <a class="demon-card" href="./rewards/azazel.html" data-tradition="Apocryphal">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/azazel.jpg and update rewards/azazel.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #6d3124 0%, #3b1912 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#deb76888;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#deb768;text-transform:uppercase;">Plate XII</span>
-      <div class="medallion-initial" style="border-color:#deb768;color:#deb768;">A</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Azazel</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#deb768;margin-top:4px;">Apocryphal</div>
-    </div>
-  </div>
+  <img src="./assets/images/azazel.jpg" alt="Azazel — Original Scapegoat &amp; Chaos Stylist" />
 </div>
       <div class="meta">Plate XII · Apocryphal</div>
       <h3>Azazel</h3>
@@ -179,14 +203,30 @@
     </a>
 <a class="demon-card" href="./rewards/mephistopheles.html" data-tradition="Medieval Lore">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/mephistopheles.jpg and update rewards/mephistopheles.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #32302d 0%, #1c1b19 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#c7a45888;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#c7a458;text-transform:uppercase;">Plate XIII</span>
-      <div class="medallion-initial" style="border-color:#c7a458;color:#c7a458;">M</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Mephistopheles</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#c7a458;margin-top:4px;">Medieval Lore</div>
-    </div>
+  <!-- Drop a custom illustration at assets/images/mephistopheles.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #32302d 0%, #1c1b19 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Mephistopheles combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#c7a458" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#c7a458" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#c7a458" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XIII</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#c7a458" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#c7a458" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#c7a458" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#942b20" fill-opacity="0.62" stroke="#c7a458" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#942b20" fill-opacity="0.62" stroke="#c7a458" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#1c1b19" stroke="#c7a458" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#c7a458" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#c7a458" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#c7a458" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#c7a458" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#942b20" fill-opacity="0.72" stroke="#c7a458" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#c7a458" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">M</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#c7a458" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Mephistopheles</text>
+      <text x="150" y="352" text-anchor="middle" fill="#c7a458" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Medieval Lore</text>
+    </svg>
   </div>
 </div>
       <div class="meta">Plate XIII · Medieval Lore</div>
@@ -195,14 +235,30 @@
     </a>
 <a class="demon-card" href="./rewards/bifrons.html" data-tradition="Grimoire">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/bifrons.jpg and update rewards/bifrons.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #2b3945 0%, #161e26 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#dcc18288;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#dcc182;text-transform:uppercase;">Plate XIV</span>
-      <div class="medallion-initial" style="border-color:#dcc182;color:#dcc182;">B</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Bifrons</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#dcc182;margin-top:4px;">Grimoire</div>
-    </div>
+  <!-- Drop a custom illustration at assets/images/bifrons.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #2b3945 0%, #161e26 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Bifrons combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#dcc182" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#dcc182" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#dcc182" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XIV</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#dcc182" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#dcc182" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#dcc182" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#b8863c" fill-opacity="0.62" stroke="#dcc182" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#b8863c" fill-opacity="0.62" stroke="#dcc182" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#161e26" stroke="#dcc182" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#dcc182" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#dcc182" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#dcc182" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#dcc182" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#b8863c" fill-opacity="0.72" stroke="#dcc182" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#dcc182" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">B</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#dcc182" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Bifrons</text>
+      <text x="150" y="352" text-anchor="middle" fill="#dcc182" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Grimoire</text>
+    </svg>
   </div>
 </div>
       <div class="meta">Plate XIV · Grimoire</div>
@@ -211,15 +267,7 @@
     </a>
 <a class="demon-card" href="./rewards/stolas.html" data-tradition="Grimoire">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/stolas.jpg and update rewards/stolas.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #243a4d 0%, #14202c 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#dfbe7288;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#dfbe72;text-transform:uppercase;">Plate XV</span>
-      <div class="medallion-initial" style="border-color:#dfbe72;color:#dfbe72;">S</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Stolas</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#dfbe72;margin-top:4px;">Grimoire</div>
-    </div>
-  </div>
+  <img src="./assets/images/stolas.jpg" alt="Stolas — Soft-Spoken Prince of Niche Hyperfixations" />
 </div>
       <div class="meta">Plate XV · Grimoire</div>
       <h3>Stolas</h3>
@@ -227,19 +275,307 @@
     </a>
 <a class="demon-card" href="./rewards/abaddon.html" data-tradition="Biblical">
       <div class="plate-frame">
-  <!-- Drop a custom illustration at assets/images/abaddon.jpg and update rewards/abaddon.json "image" field to replace this medallion -->
-  <div class="medallion-plate" style="background:linear-gradient(155deg, #3f1e1a 0%, #210e0c 100%);color:#f6f1e7;">
-    <div class="medallion-inner" style="border-color:#d6a96088;">
-      <span class="font-mono" style="font-size:0.68rem;letter-spacing:0.2em;color:#d6a960;text-transform:uppercase;">Plate XVI</span>
-      <div class="medallion-initial" style="border-color:#d6a960;color:#d6a960;">A</div>
-      <div class="font-serif" style="font-size:1.85rem;font-weight:600;line-height:1.1;">Abaddon</div>
-      <div class="font-serif" style="font-style:italic;font-size:0.9rem;color:#d6a960;margin-top:4px;">Biblical</div>
-    </div>
+  <!-- Drop a custom illustration at assets/images/abaddon.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #3f1e1a 0%, #210e0c 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Abaddon combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#d6a960" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#d6a960" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#d6a960" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XVI</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#d6a960" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#d6a960" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#d6a960" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#b8502e" fill-opacity="0.62" stroke="#d6a960" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#b8502e" fill-opacity="0.62" stroke="#d6a960" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#210e0c" stroke="#d6a960" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#d6a960" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#d6a960" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#d6a960" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#d6a960" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#b8502e" fill-opacity="0.72" stroke="#d6a960" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#d6a960" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">A</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#d6a960" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Abaddon</text>
+      <text x="150" y="352" text-anchor="middle" fill="#d6a960" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Biblical</text>
+    </svg>
   </div>
 </div>
       <div class="meta">Plate XVI · Biblical</div>
       <h3>Abaddon</h3>
       <p class="epithet">Patron of Burning Bridges &amp; Fresh Tabs</p>
+    </a>
+<a class="demon-card" href="./rewards/lucifer.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <img src="./assets/images/lucifer.jpg" alt="Lucifer — Morningstar of Charisma &amp; Piano-Bar Therapy" />
+</div>
+      <div class="meta">Plate XVII · Pop Culture</div>
+      <h3>Lucifer</h3>
+      <p class="epithet">Morningstar of Charisma &amp; Piano-Bar Therapy</p>
+    </a>
+<a class="demon-card" href="./rewards/crowley.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <img src="./assets/images/crowley.jpg" alt="Crowley — Snarky Deal-Maker &amp; Secret Softie" />
+</div>
+      <div class="meta">Plate XVIII · Pop Culture</div>
+      <h3>Crowley</h3>
+      <p class="epithet">Snarky Deal-Maker &amp; Secret Softie</p>
+    </a>
+<a class="demon-card" href="./rewards/mazikeen.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <!-- Drop a custom illustration at assets/images/mazikeen.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #2c1922 0%, #160c11 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Mazikeen combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#d4b36d" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#d4b36d" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#d4b36d" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XIX</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#d4b36d" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#d4b36d" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#d4b36d" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#9e2e36" fill-opacity="0.62" stroke="#d4b36d" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#9e2e36" fill-opacity="0.62" stroke="#d4b36d" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#160c11" stroke="#d4b36d" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#d4b36d" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#d4b36d" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#d4b36d" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#d4b36d" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#9e2e36" fill-opacity="0.72" stroke="#d4b36d" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#d4b36d" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">M</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#d4b36d" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Mazikeen</text>
+      <text x="150" y="352" text-anchor="middle" fill="#d4b36d" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Pop Culture</text>
+    </svg>
+  </div>
+</div>
+      <div class="meta">Plate XIX · Pop Culture</div>
+      <h3>Mazikeen</h3>
+      <p class="epithet">Fierce Lieutenant of Zero Sugar-Coating</p>
+    </a>
+<a class="demon-card" href="./rewards/pazuzu.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <!-- Drop a custom illustration at assets/images/pazuzu.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #4a351e 0%, #261a0e 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Pazuzu combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#deb667" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#deb667" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#deb667" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XX</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#deb667" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#deb667" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#deb667" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#2b6b66" fill-opacity="0.62" stroke="#deb667" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#2b6b66" fill-opacity="0.62" stroke="#deb667" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#261a0e" stroke="#deb667" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#deb667" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#deb667" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#deb667" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#deb667" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#2b6b66" fill-opacity="0.72" stroke="#deb667" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#deb667" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">P</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#deb667" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Pazuzu</text>
+      <text x="150" y="352" text-anchor="middle" fill="#deb667" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Pop Culture</text>
+    </svg>
+  </div>
+</div>
+      <div class="meta">Plate XX · Pop Culture</div>
+      <h3>Pazuzu</h3>
+      <p class="epithet">Winged Wind King &amp; Chaotic Protector</p>
+    </a>
+<a class="demon-card" href="./rewards/baphomet.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <!-- Drop a custom illustration at assets/images/baphomet.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #233238 0%, #111a1e 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Baphomet combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#dcc07a" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#dcc07a" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#dcc07a" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XXI</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#dcc07a" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#dcc07a" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#dcc07a" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#8c6b32" fill-opacity="0.62" stroke="#dcc07a" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#8c6b32" fill-opacity="0.62" stroke="#dcc07a" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#111a1e" stroke="#dcc07a" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#dcc07a" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#dcc07a" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#dcc07a" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#dcc07a" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#8c6b32" fill-opacity="0.72" stroke="#dcc07a" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#dcc07a" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">B</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#dcc07a" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Baphomet</text>
+      <text x="150" y="352" text-anchor="middle" fill="#dcc07a" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Pop Culture</text>
+    </svg>
+  </div>
+</div>
+      <div class="meta">Plate XXI · Pop Culture</div>
+      <h3>Baphomet</h3>
+      <p class="epithet">Balanced Contrarian &amp; Devil’s Advocate</p>
+    </a>
+<a class="demon-card" href="./rewards/chernabog.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <!-- Drop a custom illustration at assets/images/chernabog.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #1f1e36 0%, #100f1f 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Chernabog combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#c8b074" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#c8b074" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#c8b074" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XXII</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#c8b074" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#c8b074" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#c8b074" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#7a2f46" fill-opacity="0.62" stroke="#c8b074" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#7a2f46" fill-opacity="0.62" stroke="#c8b074" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#100f1f" stroke="#c8b074" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#c8b074" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#c8b074" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#c8b074" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#c8b074" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#7a2f46" fill-opacity="0.72" stroke="#c8b074" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#c8b074" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">C</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#c8b074" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Chernabog</text>
+      <text x="150" y="352" text-anchor="middle" fill="#c8b074" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Pop Culture</text>
+    </svg>
+  </div>
+</div>
+      <div class="meta">Plate XXII · Pop Culture</div>
+      <h3>Chernabog</h3>
+      <p class="epithet">Conductor of Dramatic Midnight Playlists</p>
+    </a>
+<a class="demon-card" href="./rewards/krampus.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <!-- Drop a custom illustration at assets/images/krampus.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #421e1e 0%, #220e0e 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Krampus combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#dbb66a" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#dbb66a" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#dbb66a" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XXIII</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#dbb66a" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#dbb66a" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#dbb66a" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#23523a" fill-opacity="0.62" stroke="#dbb66a" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#23523a" fill-opacity="0.62" stroke="#dbb66a" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#220e0e" stroke="#dbb66a" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#dbb66a" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#dbb66a" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#dbb66a" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#dbb66a" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#23523a" fill-opacity="0.72" stroke="#dbb66a" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#dbb66a" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">K</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#dbb66a" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Krampus</text>
+      <text x="150" y="352" text-anchor="middle" fill="#dbb66a" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Pop Culture</text>
+    </svg>
+  </div>
+</div>
+      <div class="meta">Plate XXIII · Pop Culture</div>
+      <h3>Krampus</h3>
+      <p class="epithet">Seasonal Auditor of Unkept Promises</p>
+    </a>
+<a class="demon-card" href="./rewards/samael.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <!-- Drop a custom illustration at assets/images/samael.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #2c2238 0%, #16101d 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Samael combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#d8b772" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#d8b772" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#d8b772" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XXIV</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#d8b772" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#d8b772" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#d8b772" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#a3352b" fill-opacity="0.62" stroke="#d8b772" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#a3352b" fill-opacity="0.62" stroke="#d8b772" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#16101d" stroke="#d8b772" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#d8b772" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#d8b772" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#d8b772" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#d8b772" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#a3352b" fill-opacity="0.72" stroke="#d8b772" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#d8b772" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">S</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#d8b772" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Samael</text>
+      <text x="150" y="352" text-anchor="middle" fill="#d8b772" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Pop Culture</text>
+    </svg>
+  </div>
+</div>
+      <div class="meta">Plate XXIV · Pop Culture</div>
+      <h3>Samael</h3>
+      <p class="epithet">Silver-Tongued Prosecutor &amp; Plot-Twist Specialist</p>
+    </a>
+<a class="demon-card" href="./rewards/alastor.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <!-- Drop a custom illustration at assets/images/alastor.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #4d191e 0%, #260b0e 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Alastor combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#e6c27a" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#e6c27a" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#e6c27a" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XXV</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#e6c27a" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#e6c27a" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#e6c27a" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#b8762c" fill-opacity="0.62" stroke="#e6c27a" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#b8762c" fill-opacity="0.62" stroke="#e6c27a" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#260b0e" stroke="#e6c27a" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#e6c27a" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#e6c27a" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#e6c27a" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#e6c27a" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#b8762c" fill-opacity="0.72" stroke="#e6c27a" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#e6c27a" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">A</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#e6c27a" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Alastor</text>
+      <text x="150" y="352" text-anchor="middle" fill="#e6c27a" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Pop Culture</text>
+    </svg>
+  </div>
+</div>
+      <div class="meta">Plate XXV · Pop Culture</div>
+      <h3>Alastor</h3>
+      <p class="epithet">Vintage Showman &amp; Polite Menace</p>
+    </a>
+<a class="demon-card" href="./rewards/mara.html" data-tradition="Pop Culture">
+      <div class="plate-frame">
+  <!-- Drop a custom illustration at assets/images/mara.jpg and re-run npm run build:static to replace this plate -->
+  <div class="medallion-plate" style="background:linear-gradient(155deg, #382147 0%, #1c0f24 100%);color:#f6f1e7;padding:12px;">
+    <svg viewBox="0 0 300 400" style="width:100%;height:100%;display:block;" role="img" aria-label="Mara combined character and symbolic plate">
+      <rect x="12" y="12" width="276" height="376" fill="none" stroke="#dfbc74" stroke-width="1.5" stroke-opacity="0.72" />
+      <rect x="20" y="20" width="260" height="360" fill="none" stroke="#dfbc74" stroke-width="0.9" stroke-opacity="0.45" />
+      <text x="150" y="52" text-anchor="middle" fill="#dfbc74" font-family="IBM Plex Mono, monospace" font-size="10.5" letter-spacing="2.8">PLATE XXVI</text>
+      <path d="M64 268 L64 152 Q64 74 150 74 Q236 74 236 152 L236 268 Z" fill="none" stroke="#dfbc74" stroke-width="1" stroke-opacity="0.42" />
+      <circle cx="150" cy="176" r="82" fill="none" stroke="#dfbc74" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.55" />
+      <circle cx="150" cy="176" r="70" fill="rgba(246,241,231,0.08)" stroke="#dfbc74" stroke-width="1" stroke-opacity="0.55" />
+      <path d="M150 186 C116 146, 80 138, 66 172 C80 184, 96 184, 108 194 C86 202, 82 220, 96 232 C116 226, 134 212, 150 202 Z" fill="#b04870" fill-opacity="0.62" stroke="#dfbc74" stroke-width="1.4" />
+      <path d="M150 186 C184 146, 220 138, 234 172 C220 184, 204 184, 192 194 C214 202, 218 220, 204 232 C184 226, 166 212, 150 202 Z" fill="#b04870" fill-opacity="0.62" stroke="#dfbc74" stroke-width="1.4" />
+      <path d="M96 266 C100 222, 120 202, 150 202 C180 202, 200 222, 204 266 Z" fill="#1c0f24" stroke="#dfbc74" stroke-width="1.8" />
+      <path d="M134 146 C120 124, 118 112, 126 102 C128 118, 134 130, 142 142 Z" fill="#dfbc74" fill-opacity="0.9" />
+      <path d="M166 146 C180 124, 182 112, 174 102 C172 118, 166 130, 158 142 Z" fill="#dfbc74" fill-opacity="0.9" />
+      <ellipse cx="150" cy="164" rx="26" ry="32" fill="#f6f1e7" fill-opacity="0.16" stroke="#dfbc74" stroke-width="1.8" />
+      <ellipse cx="140" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <ellipse cx="160" cy="160" rx="4" ry="2.2" fill="#fbe29f" />
+      <path d="M142 178 Q150 183 158 177" fill="none" stroke="#dfbc74" stroke-width="1.4" stroke-linecap="round" />
+      <circle cx="150" cy="232" r="16" fill="#b04870" fill-opacity="0.72" stroke="#dfbc74" stroke-width="1.4" />
+      <text x="150" y="238" text-anchor="middle" fill="#dfbc74" font-family="Cormorant Garamond, Georgia, serif" font-size="18" font-weight="600">M</text>
+      <line x1="64" y1="292" x2="236" y2="292" stroke="#dfbc74" stroke-width="1" stroke-opacity="0.55" />
+      <text x="150" y="328" text-anchor="middle" fill="#f6f1e7" font-family="Cormorant Garamond, Georgia, serif" font-size="29" font-weight="600">Mara</text>
+      <text x="150" y="352" text-anchor="middle" fill="#dfbc74" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13.5">Pop Culture</text>
+    </svg>
+  </div>
+</div>
+      <div class="meta">Plate XXVI · Pop Culture</div>
+      <h3>Mara</h3>
+      <p class="epithet">Architect of Daydreams &amp; Suspicious Distractions</p>
     </a>
   </div>
 </section>
