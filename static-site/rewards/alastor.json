@@ -20,7 +20,7 @@
   "archRivalId": "crowley",
   "shareLine": "I got Alastor — Vintage Showman & Polite Menace. Stay tuned—this smile is fully operational.",
   "quote": "You are never fully dressed without a smile and a subtle element of suspense.",
-  "image": null,
+  "image": "./assets/images/alastor.jpg",
   "illustrationSlot": "assets/images/alastor.jpg",
   "palette": {
     "bg": "#4d191e",

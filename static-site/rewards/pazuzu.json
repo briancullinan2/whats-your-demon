@@ -20,7 +20,7 @@
   "archRivalId": "buer",
   "shareLine": "I got Pazuzu — Winged Wind King & Chaotic Protector. Yes I look dramatic, yes I am guarding your porch.",
   "quote": "Sometimes the safest door lock is a slightly intimidating reputation.",
-  "image": null,
+  "image": "./assets/images/pazuzu.jpg",
   "illustrationSlot": "assets/images/pazuzu.jpg",
   "palette": {
     "bg": "#4a351e",

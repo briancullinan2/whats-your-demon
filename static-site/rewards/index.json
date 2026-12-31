@@ -135,7 +135,7 @@
     "epithet": "Architect of 2 A.M. Furniture Rearranging",
     "tradition": "Grimoire",
     "plateNumber": "Plate XIV",
-    "image": null,
+    "image": "./assets/images/bifrons.jpg",
     "rewardJson": "./rewards/bifrons.json",
     "rewardPage": "./rewards/bifrons.html"
   },
@@ -195,7 +195,7 @@
     "epithet": "Winged Wind King & Chaotic Protector",
     "tradition": "Pop Culture",
     "plateNumber": "Plate XX",
-    "image": null,
+    "image": "./assets/images/pazuzu.jpg",
     "rewardJson": "./rewards/pazuzu.json",
     "rewardPage": "./rewards/pazuzu.html"
   },
@@ -215,7 +215,7 @@
     "epithet": "Conductor of Dramatic Midnight Playlists",
     "tradition": "Pop Culture",
     "plateNumber": "Plate XXII",
-    "image": null,
+    "image": "./assets/images/chernabog.jpg",
     "rewardJson": "./rewards/chernabog.json",
     "rewardPage": "./rewards/chernabog.html"
   },
@@ -225,7 +225,7 @@
     "epithet": "Seasonal Auditor of Unkept Promises",
     "tradition": "Pop Culture",
     "plateNumber": "Plate XXIII",
-    "image": null,
+    "image": "./assets/images/krampus.jpg",
     "rewardJson": "./rewards/krampus.json",
     "rewardPage": "./rewards/krampus.html"
   },
@@ -245,7 +245,7 @@
     "epithet": "Vintage Showman & Polite Menace",
     "tradition": "Pop Culture",
     "plateNumber": "Plate XXV",
-    "image": null,
+    "image": "./assets/images/alastor.jpg",
     "rewardJson": "./rewards/alastor.json",
     "rewardPage": "./rewards/alastor.html"
   },

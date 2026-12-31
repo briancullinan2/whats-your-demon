@@ -20,7 +20,7 @@
   "archRivalId": "beelzebub",
   "shareLine": "I got Krampus — Seasonal Auditor of Unkept Promises. Your December charm offensive was noticed and declined.",
   "quote": "I am not cynical. I simply check the whole year’s ledger, not just the final week.",
-  "image": null,
+  "image": "./assets/images/krampus.jpg",
   "illustrationSlot": "assets/images/krampus.jpg",
   "palette": {
     "bg": "#421e1e",

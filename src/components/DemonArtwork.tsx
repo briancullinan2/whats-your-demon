@@ -412,7 +412,7 @@ export function DemonArtwork({
             onError={() => setImgFailed(true)}
             className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
           />
-          {/* Subtle esoteric gold-leaf symbology overlay uniting all organic portraits */}
+          {/* Wild esoteric gold-leaf sacred-geometry frame overlay uniting all organic portraits */}
           <svg
             viewBox="0 0 300 400"
             aria-hidden="true"
@@ -426,7 +426,7 @@ export function DemonArtwork({
               fill="none"
               stroke={demon.palette.gold}
               strokeWidth="1"
-              strokeOpacity="0.58"
+              strokeOpacity="0.62"
             />
             <rect
               x="14"
@@ -436,13 +436,49 @@ export function DemonArtwork({
               fill="none"
               stroke={demon.palette.gold}
               strokeWidth="0.6"
-              strokeOpacity="0.34"
+              strokeOpacity="0.38"
             />
-            {/* Corner sacred-geometry quarter arcs */}
-            <path d="M14 42 Q42 42 42 14" fill="none" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.55" />
-            <path d="M286 42 Q258 42 258 14" fill="none" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.55" />
-            <path d="M14 358 Q42 358 42 386" fill="none" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.55" />
-            <path d="M286 358 Q258 358 258 386" fill="none" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.55" />
+            {/* Delicate sweeping outer planetary ellipses */}
+            <ellipse
+              cx="150"
+              cy="200"
+              rx="144"
+              ry="184"
+              fill="none"
+              stroke={demon.palette.gold}
+              strokeWidth="0.65"
+              strokeDasharray="3 5"
+              strokeOpacity="0.42"
+            />
+            <ellipse
+              cx="150"
+              cy="200"
+              rx="156"
+              ry="96"
+              fill="none"
+              stroke={demon.palette.gold}
+              strokeWidth="0.55"
+              strokeOpacity="0.28"
+              transform="rotate(-24 150 200)"
+            />
+            <ellipse
+              cx="150"
+              cy="200"
+              rx="156"
+              ry="96"
+              fill="none"
+              stroke={demon.palette.gold}
+              strokeWidth="0.55"
+              strokeOpacity="0.24"
+              transform="rotate(24 150 200)"
+            />
+            {/* Corner sacred-geometry quarter arcs & miniature triangle seals */}
+            <path d="M14 48 Q48 48 48 14" fill="none" stroke={demon.palette.gold} strokeWidth="0.95" strokeOpacity="0.62" />
+            <path d="M286 48 Q252 48 252 14" fill="none" stroke={demon.palette.gold} strokeWidth="0.95" strokeOpacity="0.62" />
+            <path d="M14 352 Q48 352 48 386" fill="none" stroke={demon.palette.gold} strokeWidth="0.95" strokeOpacity="0.62" />
+            <path d="M286 352 Q252 352 252 386" fill="none" stroke={demon.palette.gold} strokeWidth="0.95" strokeOpacity="0.62" />
+            <polygon points="27,22 33,32 21,32" fill="none" stroke={demon.palette.gold} strokeWidth="0.7" strokeOpacity="0.65" />
+            <polygon points="273,32 279,22 267,22" fill="none" stroke={demon.palette.gold} strokeWidth="0.7" strokeOpacity="0.65" />
             {/* Corner diamond florets */}
             {[
               [14, 14],
@@ -454,17 +490,19 @@ export function DemonArtwork({
                 key={`img-${cx}-${cy}`}
                 points={`${cx},${cy - 4.5} ${cx + 4.5},${cy} ${cx},${cy + 4.5} ${cx - 4.5},${cy}`}
                 fill={demon.palette.gold}
-                fillOpacity="0.82"
+                fillOpacity="0.88"
               />
             ))}
-            {/* Subtle top celestial eye/star crest */}
-            <circle cx="150" cy="14" r="9" fill={demon.palette.bgSecondary} fillOpacity="0.72" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.75" />
-            <path d="M150 8 L151.8 12.2 L156 14 L151.8 15.8 L150 20 L148.2 15.8 L144 14 L148.2 12.2 Z" fill={demon.palette.gold} fillOpacity="0.9" />
-            {/* Subtle side astrological ticks */}
-            <line x1="9" y1="200" x2="21" y2="200" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.65" />
-            <line x1="279" y1="200" x2="291" y2="200" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.65" />
-            <circle cx="14" cy="200" r="2.2" fill={demon.palette.gold} fillOpacity="0.75" />
-            <circle cx="286" cy="200" r="2.2" fill={demon.palette.gold} fillOpacity="0.75" />
+            {/* Top celestial star crest */}
+            <circle cx="150" cy="14" r="9.5" fill={demon.palette.bgSecondary} fillOpacity="0.78" stroke={demon.palette.gold} strokeWidth="0.95" strokeOpacity="0.8" />
+            <path d="M150 7.5 L151.8 12.2 L156.5 14 L151.8 15.8 L150 20.5 L148.2 15.8 L143.5 14 L148.2 12.2 Z" fill={demon.palette.gold} fillOpacity="0.95" />
+            {/* Side planetary compass nodes */}
+            <line x1="9" y1="200" x2="23" y2="200" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.72" />
+            <line x1="277" y1="200" x2="291" y2="200" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.72" />
+            <circle cx="14" cy="200" r="3" fill={demon.palette.bgSecondary} stroke={demon.palette.gold} strokeWidth="0.9" />
+            <circle cx="286" cy="200" r="3" fill={demon.palette.bgSecondary} stroke={demon.palette.gold} strokeWidth="0.9" />
+            {/* Subtle bottom crescent accent */}
+            <path d="M144 386 A7 7 0 1 0 156 386 A5 5 0 1 1 144 386 Z" fill={demon.palette.gold} fillOpacity="0.75" />
           </svg>
         </>
       ) : (

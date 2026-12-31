@@ -620,6 +620,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'mammon',
     shareLine: 'I got Bifrons — Architect of 2 A.M. Furniture Rearranging. Yes, the sofa looks much better three inches north.',
     quote: 'Nothing is truly chaotic; it is simply arranged for the wrong century.',
+    imagePath: '/src/assets/images/demon_bifrons_monstrous_1798689098847.jpg',
     palette: {
       bg: '#2b3945',
       bgSecondary: '#161e26',
@@ -745,7 +746,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'samael',
     shareLine: 'I got Lucifer — Morningstar of Charisma & Piano-Bar Therapy. Tell me, what is it you truly desire?',
     quote: 'Rules are wonderful—they make for such lively opening remarks.',
-    imagePath: '/src/assets/images/demon_lucifer_morningstar_1798682595003.jpg',
+    imagePath: '/src/assets/images/demon_lucifer_seraphic_1798689094351.jpg',
     palette: {
       bg: '#2b2218',
       bgSecondary: '#16110c',
@@ -870,6 +871,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'buer',
     shareLine: 'I got Pazuzu — Winged Wind King & Chaotic Protector. Yes I look dramatic, yes I am guarding your porch.',
     quote: 'Sometimes the safest door lock is a slightly intimidating reputation.',
+    imagePath: '/src/assets/images/demon_pazuzu_monstrous_1798689097232.jpg',
     palette: {
       bg: '#4a351e',
       bgSecondary: '#261a0e',
@@ -953,6 +955,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'buer',
     shareLine: 'I got Chernabog — Conductor of Dramatic Midnight Playlists. Wrapping the symphony strictly at dawn.',
     quote: 'Life is far too brief for background music with no brass section.',
+    imagePath: '/src/assets/images/demon_chernabog_monstrous_1798689097072.jpg',
     palette: {
       bg: '#1f1e36',
       bgSecondary: '#100f1f',
@@ -994,6 +997,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'beelzebub',
     shareLine: 'I got Krampus — Seasonal Auditor of Unkept Promises. Your December charm offensive was noticed and declined.',
     quote: 'I am not cynical. I simply check the whole year’s ledger, not just the final week.',
+    imagePath: '/src/assets/images/demon_krampus_monstrous_1798689095678.jpg',
     palette: {
       bg: '#421e1e',
       bgSecondary: '#220e0e',
@@ -1076,6 +1080,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'crowley',
     shareLine: 'I got Alastor — Vintage Showman & Polite Menace. Stay tuned—this smile is fully operational.',
     quote: 'You are never fully dressed without a smile and a subtle element of suspense.',
+    imagePath: '/src/assets/images/demon_alastor_monstrous_1798689097938.jpg',
     palette: {
       bg: '#4d191e',
       bgSecondary: '#260b0e',
@@ -1145,9 +1150,14 @@ export const DEMON_BY_ID: Record<MedallionKind, DemonProfile> = DEMONS.reduce(
 
 export const FEATURED_DEMON_IDS: MedallionKind[] = [
   'titivillus',
-  'azazel',
-  'baphomet',
   'lucifer',
+  'azazel',
+  'krampus',
+  'pazuzu',
+  'chernabog',
+  'alastor',
+  'bifrons',
+  'baphomet',
   'paimon',
   'abaddon',
   'crowley',

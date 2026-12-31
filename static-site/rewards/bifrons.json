@@ -20,7 +20,7 @@
   "archRivalId": "mammon",
   "shareLine": "I got Bifrons — Architect of 2 A.M. Furniture Rearranging. Yes, the sofa looks much better three inches north.",
   "quote": "Nothing is truly chaotic; it is simply arranged for the wrong century.",
-  "image": null,
+  "image": "./assets/images/bifrons.jpg",
   "illustrationSlot": "assets/images/bifrons.jpg",
   "palette": {
     "bg": "#2b3945",

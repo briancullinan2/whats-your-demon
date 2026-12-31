@@ -47,9 +47,9 @@ export function CompendiumView({
             The Illuminated Compendium
           </h1>
           <p className="text-base leading-relaxed text-[var(--color-ink-muted)]">
-            Every possible outcome from the quiz—eighteen painted portraits infused with golden
-            esoteric symbology, plus eight anthropomorphized gilded folio plates across scripture,
-            folklore, and pop culture.
+            Every possible outcome from the quiz—twenty-three full-color painted portraits infused
+            with sacred geometry and monstrous beauty, plus three gilded folio plates across
+            scripture, folklore, and pop culture.
           </p>
         </div>
 
