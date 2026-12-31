@@ -20,7 +20,7 @@
   "archRivalId": "lilith",
   "shareLine": "I got Paimon — King of Loud Entrances & Elite Networking. Cue the trumpets and introduce me to your boss.",
   "quote": "If a room did not notice you arrive, did you truly attend?",
-  "image": null,
+  "image": "./assets/images/paimon.jpg",
   "illustrationSlot": "assets/images/paimon.jpg",
   "palette": {
     "bg": "#6a4018",

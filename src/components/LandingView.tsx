@@ -131,7 +131,7 @@ export function LandingView({
               <span aria-hidden="true">·</span>
               <span className="font-mono tabular-nums">14 everyday questions</span>
               <span aria-hidden="true">·</span>
-              <span>12 painted portraits + 14 symbolic folios</span>
+              <span>18 painted esoteric portraits + 8 symbolic folios</span>
               <span aria-hidden="true">·</span>
               <span>About 3 minutes</span>
             </div>
@@ -152,7 +152,7 @@ export function LandingView({
               Painted Gallery · {featuredDemons.length} Character &amp; Symbology Plates
             </p>
             <h2 className="mt-2 font-display text-3xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-4xl">
-              Twelve illustrated portraits combining character &amp; lore
+              Eighteen illustrated portraits uniting character &amp; esoteric lore
             </h2>
           </div>
           <button
@@ -234,7 +234,7 @@ export function LandingView({
                   ·
                 </span>
                 <span className="font-mono text-xs text-[var(--color-ink-soft)]">
-                  Plus Lucifer, Crowley, Mazikeen, Pazuzu, Baphomet, Chernabog, Krampus, Samael, Alastor &amp; Mara
+                  Plus Mazikeen, Pazuzu, Chernabog, Krampus, Samael, Alastor, Mara &amp; Bifrons
                 </span>
               </div>
             </div>

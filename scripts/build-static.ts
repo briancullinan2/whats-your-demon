@@ -813,7 +813,18 @@ function renderFooter(prefix: string): string {
 function renderArtworkBlock(demon: DemonProfile, hasImage: boolean, prefix: string): string {
   if (hasImage) {
     return `<div class="plate-frame">
-  <img src="${prefix}assets/images/${demon.id}.jpg" alt="${escapeHtml(demon.name)} — ${escapeHtml(demon.epithet)}" />
+  <div style="position:relative;overflow:hidden;">
+    <img src="${prefix}assets/images/${demon.id}.jpg" alt="${escapeHtml(demon.name)} — ${escapeHtml(demon.epithet)}" />
+    <svg viewBox="0 0 300 400" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;">
+      <rect x="9" y="9" width="282" height="382" fill="none" stroke="${demon.palette.gold}" stroke-width="1" stroke-opacity="0.58" />
+      <rect x="14" y="14" width="272" height="372" fill="none" stroke="${demon.palette.gold}" stroke-width="0.6" stroke-opacity="0.34" />
+      <path d="M14 42 Q42 42 42 14 M286 42 Q258 42 258 14 M14 358 Q42 358 42 386 M286 358 Q258 358 258 386" fill="none" stroke="${demon.palette.gold}" stroke-width="0.9" stroke-opacity="0.55" />
+      <circle cx="150" cy="14" r="9" fill="${demon.palette.bgSecondary}" fill-opacity="0.72" stroke="${demon.palette.gold}" stroke-width="0.9" stroke-opacity="0.75" />
+      <path d="M150 8 L151.8 12.2 L156 14 L151.8 15.8 L150 20 L148.2 15.8 L144 14 L148.2 12.2 Z" fill="${demon.palette.gold}" fill-opacity="0.9" />
+      <line x1="9" y1="200" x2="21" y2="200" stroke="${demon.palette.gold}" stroke-width="0.9" stroke-opacity="0.65" />
+      <line x1="279" y1="200" x2="291" y2="200" stroke="${demon.palette.gold}" stroke-width="0.9" stroke-opacity="0.65" />
+    </svg>
+  </div>
 </div>`;
   }
   return `<div class="plate-frame">
@@ -1373,8 +1384,8 @@ function build(): void {
 <section class="container section">
   <div class="section-header">
     <div>
-      <p class="eyebrow">Painted Gallery · ${featured.length} Character &amp; Symbology Plates</p>
-      <h2>Twelve illustrated portraits combining character &amp; lore</h2>
+      <p class="eyebrow">Painted Gallery · ${featured.length} Esoteric Character &amp; Lore Plates</p>
+      <h2>Eighteen illustrated portraits uniting character &amp; esoteric lore</h2>
     </div>
     <a class="text-link" href="./compendium.html">View all ${DEMONS.length} separate reward pages</a>
   </div>

@@ -403,14 +403,70 @@ export function DemonArtwork({
       }}
     >
       {useImage ? (
-        <img
-          src={demon.imagePath}
-          alt={`${demon.name} — ${demon.epithet}`}
-          referrerPolicy="no-referrer"
-          loading={priority ? 'eager' : 'lazy'}
-          onError={() => setImgFailed(true)}
-          className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
-        />
+        <>
+          <img
+            src={demon.imagePath}
+            alt={`${demon.name} — ${demon.epithet}`}
+            referrerPolicy="no-referrer"
+            loading={priority ? 'eager' : 'lazy'}
+            onError={() => setImgFailed(true)}
+            className="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]"
+          />
+          {/* Subtle esoteric gold-leaf symbology overlay uniting all organic portraits */}
+          <svg
+            viewBox="0 0 300 400"
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 h-full w-full"
+          >
+            <rect
+              x="9"
+              y="9"
+              width="282"
+              height="382"
+              fill="none"
+              stroke={demon.palette.gold}
+              strokeWidth="1"
+              strokeOpacity="0.58"
+            />
+            <rect
+              x="14"
+              y="14"
+              width="272"
+              height="372"
+              fill="none"
+              stroke={demon.palette.gold}
+              strokeWidth="0.6"
+              strokeOpacity="0.34"
+            />
+            {/* Corner sacred-geometry quarter arcs */}
+            <path d="M14 42 Q42 42 42 14" fill="none" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.55" />
+            <path d="M286 42 Q258 42 258 14" fill="none" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.55" />
+            <path d="M14 358 Q42 358 42 386" fill="none" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.55" />
+            <path d="M286 358 Q258 358 258 386" fill="none" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.55" />
+            {/* Corner diamond florets */}
+            {[
+              [14, 14],
+              [286, 14],
+              [14, 386],
+              [286, 386],
+            ].map(([cx, cy]) => (
+              <polygon
+                key={`img-${cx}-${cy}`}
+                points={`${cx},${cy - 4.5} ${cx + 4.5},${cy} ${cx},${cy + 4.5} ${cx - 4.5},${cy}`}
+                fill={demon.palette.gold}
+                fillOpacity="0.82"
+              />
+            ))}
+            {/* Subtle top celestial eye/star crest */}
+            <circle cx="150" cy="14" r="9" fill={demon.palette.bgSecondary} fillOpacity="0.72" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.75" />
+            <path d="M150 8 L151.8 12.2 L156 14 L151.8 15.8 L150 20 L148.2 15.8 L144 14 L148.2 12.2 Z" fill={demon.palette.gold} fillOpacity="0.9" />
+            {/* Subtle side astrological ticks */}
+            <line x1="9" y1="200" x2="21" y2="200" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.65" />
+            <line x1="279" y1="200" x2="291" y2="200" stroke={demon.palette.gold} strokeWidth="0.9" strokeOpacity="0.65" />
+            <circle cx="14" cy="200" r="2.2" fill={demon.palette.gold} fillOpacity="0.75" />
+            <circle cx="286" cy="200" r="2.2" fill={demon.palette.gold} fillOpacity="0.75" />
+          </svg>
+        </>
       ) : (
         <div className="relative flex h-full w-full flex-col items-center justify-center p-3">
           <div

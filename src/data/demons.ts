@@ -368,6 +368,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'lilith',
     shareLine: 'I got Paimon — King of Loud Entrances & Elite Networking. Cue the trumpets and introduce me to your boss.',
     quote: 'If a room did not notice you arrive, did you truly attend?',
+    imagePath: '/src/assets/images/demon_paimon_esoteric_1798687241067.jpg',
     palette: {
       bg: '#6a4018',
       bgSecondary: '#3b220b',
@@ -409,6 +410,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'abaddon',
     shareLine: 'I got Belial — Counsel for Weaponized Politeness. Per my previous smile, we are doing this my way.',
     quote: 'Never raise your voice when a well-placed footnote will do the heavy lifting.',
+    imagePath: '/src/assets/images/demon_belial_esoteric_1798687241104.jpg',
     palette: {
       bg: '#2b2438',
       bgSecondary: '#171221',
@@ -492,6 +494,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'azazel',
     shareLine: 'I got Astaroth — Grand Duke of Overthinking & Trivia. I already ran the forecast for your response.',
     quote: 'Hindsight is 20/20. Foresight is just anxiety with better citations.',
+    imagePath: '/src/assets/images/demon_astaroth_esoteric_1798687240532.jpg',
     palette: {
       bg: '#2c2952',
       bgSecondary: '#18162e',
@@ -575,6 +578,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'beelzebub',
     shareLine: 'I got Mephistopheles — Senior Partner, Fine Print Division. Please initial beside your mild regrets.',
     quote: 'I never write a trap. People insist on dictating the clauses themselves.',
+    imagePath: '/src/assets/images/demon_mephistopheles_esoteric_1798687239900.jpg',
     palette: {
       bg: '#32302d',
       bgSecondary: '#1c1b19',
@@ -699,6 +703,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'belial',
     shareLine: 'I got Abaddon — Patron of Burning Bridges & Fresh Tabs. I cleared the abyss and honestly it breathes so much better.',
     quote: 'Clutter is just nostalgia refusing to sign the exit paperwork.',
+    imagePath: '/src/assets/images/demon_abaddon_esoteric_1798687241168.jpg',
     palette: {
       bg: '#3f1e1a',
       bgSecondary: '#210e0c',
@@ -906,6 +911,7 @@ export const DEMONS: DemonProfile[] = [
     archRivalId: 'paimon',
     shareLine: 'I got Baphomet — Balanced Contrarian & Devil’s Advocate. Have you considered both sides of this brunch menu?',
     quote: 'Every absolute truth deserves a polite cross-examination.',
+    imagePath: '/src/assets/images/demon_baphomet_esoteric_1798687239002.jpg',
     palette: {
       bg: '#233238',
       bgSecondary: '#111a1e',
@@ -1140,8 +1146,14 @@ export const DEMON_BY_ID: Record<MedallionKind, DemonProfile> = DEMONS.reduce(
 export const FEATURED_DEMON_IDS: MedallionKind[] = [
   'titivillus',
   'azazel',
+  'baphomet',
   'lucifer',
+  'paimon',
+  'abaddon',
   'crowley',
+  'belial',
+  'mephistopheles',
+  'astaroth',
   'buer',
   'stolas',
   'leviathan',

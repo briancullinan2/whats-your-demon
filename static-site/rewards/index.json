@@ -75,7 +75,7 @@
     "epithet": "King of Loud Entrances & Elite Networking",
     "tradition": "Grimoire",
     "plateNumber": "Plate VIII",
-    "image": null,
+    "image": "./assets/images/paimon.jpg",
     "rewardJson": "./rewards/paimon.json",
     "rewardPage": "./rewards/paimon.html"
   },
@@ -85,7 +85,7 @@
     "epithet": "Counsel for Weaponized Politeness",
     "tradition": "Biblical",
     "plateNumber": "Plate IX",
-    "image": null,
+    "image": "./assets/images/belial.jpg",
     "rewardJson": "./rewards/belial.json",
     "rewardPage": "./rewards/belial.html"
   },
@@ -105,7 +105,7 @@
     "epithet": "Grand Duke of Overthinking & Trivia",
     "tradition": "Grimoire",
     "plateNumber": "Plate XI",
-    "image": null,
+    "image": "./assets/images/astaroth.jpg",
     "rewardJson": "./rewards/astaroth.json",
     "rewardPage": "./rewards/astaroth.html"
   },
@@ -125,7 +125,7 @@
     "epithet": "Senior Partner, Fine Print Division",
     "tradition": "Medieval Lore",
     "plateNumber": "Plate XIII",
-    "image": null,
+    "image": "./assets/images/mephistopheles.jpg",
     "rewardJson": "./rewards/mephistopheles.json",
     "rewardPage": "./rewards/mephistopheles.html"
   },
@@ -155,7 +155,7 @@
     "epithet": "Patron of Burning Bridges & Fresh Tabs",
     "tradition": "Biblical",
     "plateNumber": "Plate XVI",
-    "image": null,
+    "image": "./assets/images/abaddon.jpg",
     "rewardJson": "./rewards/abaddon.json",
     "rewardPage": "./rewards/abaddon.html"
   },
@@ -205,7 +205,7 @@
     "epithet": "Balanced Contrarian & Devil’s Advocate",
     "tradition": "Pop Culture",
     "plateNumber": "Plate XXI",
-    "image": null,
+    "image": "./assets/images/baphomet.jpg",
     "rewardJson": "./rewards/baphomet.json",
     "rewardPage": "./rewards/baphomet.html"
   },
